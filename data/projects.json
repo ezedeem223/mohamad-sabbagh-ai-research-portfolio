@@ -1,38 +1,298 @@
 {
   "portfolio_owner": "Mohamad Sabbagh",
-  "portfolio_theme": "Reproducible applied AI/ML systems across medical imaging, remote sensing, computer vision, and environmental ML",
-  "last_updated": "2026-05-02",
-  "portfolio_state": "finalized — all five repositories strengthened with research evidence packs",
-  "next_phase": "packaging — GitHub profile, CV, portfolio website",
+  "portfolio_theme": "World Models · Generative Video · Computer Vision · Machine Learning Systems",
+  "last_updated": "2026-12-07",
+  "portfolio_state": "Six-project research and engineering portfolio; evidence scope and availability are recorded per project.",
+  "next_phase": "Research directions are future questions, distinct from the recorded results.",
+  "profile": {
+    "name": "Mohamad Sabbagh",
+    "headline": "AI Research & Engineering",
+    "status": "Computer Science undergraduate",
+    "topics": "World Models · Generative Video · Computer Vision · Machine Learning Systems",
+    "question": "How can visual representations support temporal prediction, controllable generation and efficient learning systems?",
+    "lead": "Learning visual representations for prediction, generation and efficient computation.",
+    "introduction": "I develop and evaluate machine learning systems for visual representation learning, action-conditioned video generation and multimodal perception. My work connects model training with algorithm design, numerical and distributed engineering, efficient inference, and experimental evaluation.",
+    "github": "https://github.com/ezedeem223",
+    "linkedin": "https://www.linkedin.com/in/mohamed-sabbagh-b3a709309",
+    "website": "https://mohamad-sabbagh-ai-research-portfolio--za9699185.replit.app",
+    "research_directions": "I am interested in temporally coherent world models, conditioning beyond discrete actions, robust visual representations, efficient inference and evaluation under distribution shift. Egocentric video, continual learning and 3D/camera-conditioned generation are future directions; they are not results demonstrated by these projects."
+  },
+  "capability_groups": [
+    {
+      "id": "generative",
+      "title": "Generative Modeling & Representations",
+      "areas": [
+        "Generative AI / world models",
+        "Representation learning"
+      ],
+      "summary": "Discrete visual tokens, action-conditioned generation and frozen-interface representation recovery.",
+      "projects": [
+        "world_models",
+        "satellite"
+      ],
+      "evidence_url": "https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/IMPLEMENTATION.md"
+    },
+    {
+      "id": "vision_signals",
+      "title": "Vision, Signals & Multimodal Systems",
+      "areas": [
+        "Computer vision / signal reconstruction",
+        "Multimodal AI"
+      ],
+      "summary": "Detection-to-waveform numerical pipelines, comparative visual architectures and classifier-to-language integration.",
+      "projects": [
+        "ecg",
+        "satellite",
+        "aircraft",
+        "waste"
+      ],
+      "evidence_url": "https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/src/ecg_digitizer/runtime/pipeline.py"
+    },
+    {
+      "id": "systems",
+      "title": "Algorithms, Distributed Learning & Inference",
+      "areas": [
+        "Algorithm / data engineering",
+        "Distributed / numerical engineering"
+      ],
+      "summary": "Exact source graphs, Viterbi tracing, feature pipelines, global DDP denominators, checkpoint replay and bounded caches.",
+      "projects": [
+        "world_models",
+        "ecg",
+        "rainfall"
+      ],
+      "evidence_url": "https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/IMPLEMENTATION.md"
+    },
+    {
+      "id": "evaluation",
+      "title": "Experimental Evaluation & Research Software",
+      "areas": [
+        "Inference / research software engineering",
+        "Experimental science / evaluation"
+      ],
+      "summary": "Packaged prediction, model delivery, synthetic controls, counterfactual tests, provenance, calibration and temporal-split risk.",
+      "projects": [
+        "world_models",
+        "waste",
+        "rainfall",
+        "aircraft"
+      ],
+      "evidence_url": "https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/docs/research_pack/LEAKAGE_AND_SPLIT_RISK_AUDIT.md"
+    }
+  ],
   "projects": [
     {
-      "id": "ecg",
+      "id": "world_models",
+      "technical_stack": [
+        "Python",
+        "PyTorch",
+        "CNN–FSQ–CNN",
+        "Frame-parallel Transformer"
+      ],
+      "final_strengthening": [
+        "Exact finite source-dependency graphs: necessary-condition KD-tree filtering, full predicates, earliest witnesses, literal missingness and an independent integer-interval verifier.",
+        "TRAIN-only mature-feature fitting, continuous/discrete controls, FSQ and staged object-aware representation recovery; encoder/FSQ-frozen decoder refinement.",
+        "Block-causal four-layer dynamics with spatial/type/time encodings, action conditioning, reward/end heads and 64 visual IDs predicted in parallel within each autoregressive frame.",
+        "Differentiable generated-history learning with functional recurrent KV graphs, hard-forward surrogate gradients and gradients through frozen-decoder inputs.",
+        "Globally normalized two-rank FP32 optimization and exact model/Adam/sampler/per-rank RNG checkpoint continuation.",
+        "Complete-block caching, generated-ID-only re-prime, scoped cold/warm inference and family→parent→arm counterfactual evaluation.",
+        "Six technical pillars, all 21 mapped contribution units and 43 original claim IDs remain inspectable in the released implementation map."
+      ],
+      "safe_claims": [],
+      "unsafe_claims": [
+        "Held-out physical generalization",
+        "C4 adoption or production control"
+      ],
+      "future_only_extensions": [
+        "Independently qualified trajectory generalization",
+        "Representation/objective/exposure disentanglement"
+      ],
       "review_order": 1,
+      "title": "Object-Aware Autoregressive Video World Models",
+      "short_title": "World models",
+      "repository_url": "https://github.com/ezedeem223/object-aware-video-world-models",
+      "role": "Generative video and temporal representation research",
+      "domain": "Generative Video / World Models / ML Systems",
+      "summary": "Action-conditioned video generation with discrete visual representations, frame-parallel causal dynamics and differentiable generated-history learning. A controlled Pong study separates reconstructing fine objects from predicting their motion.",
+      "methods": [
+        "Discrete visual tokens",
+        "Frame-parallel Transformer",
+        "Recurrent gradients",
+        "Two-rank FP32"
+      ],
+      "primary_contributions": [
+        "Exact finite source-dependency graphs: necessary-condition KD-tree filtering, full predicates, earliest witnesses, literal missingness and an independent integer-interval verifier.",
+        "TRAIN-only mature-feature fitting, continuous/discrete controls, FSQ and staged object-aware representation recovery; encoder/FSQ-frozen decoder refinement.",
+        "Block-causal four-layer dynamics with spatial/type/time encodings, action conditioning, reward/end heads and 64 visual IDs predicted in parallel within each autoregressive frame.",
+        "Differentiable generated-history learning with functional recurrent KV graphs, hard-forward surrogate gradients and gradients through frozen-decoder inputs.",
+        "Globally normalized two-rank FP32 optimization and exact model/Adam/sampler/per-rank RNG checkpoint continuation.",
+        "Complete-block caching, generated-ID-only re-prime, scoped cold/warm inference and family→parent→arm counterfactual evaluation.",
+        "Six technical pillars, all 21 mapped contribution units and 43 original claim IDs remain inspectable in the released implementation map."
+      ],
+      "final_status": "Public source and evidence; execution and access scoped below.",
+      "source_revision": "45187e1c00d843d7e3ec508639b56b212bf185c0",
+      "source_tree": "1c69a154681f4adeac820d1dc10b521ec860bb3d",
+      "verified_date": "2026-12-07",
+      "source_confidence": "Source and recorded artifacts inspected at the exact revision; no new scientific experiment or model inference.",
+      "brief_path": "project_briefs/WORLD_MODELS_BRIEF.md",
+      "availability": "Public source, scalar evidence, reports and original figures; weights, raw data, ROM/state and game-derived media are not distributed.",
+      "limitation": "Exposed TRAIN reconstruction qualification; mixed future-dynamics findings. C4 was not adopted; held-out generalization is not established.",
+      "cv_positioning": "Generative video and temporal representation research",
+      "next_phase": "Open research questions are listed as future work; no unperformed result is implied.",
+      "execution_scope": "Historical scientific records and current source inspection only; portfolio software checks are separate.",
+      "scoped_license": "Existing source license and original third-party/data/model notices apply; linking an artifact does not relicense it.",
+      "metrics": [
+        {
+          "id": "WM-R01",
+          "value": "60.24%",
+          "label": "lower ball reconstruction MAE",
+          "scope": "R3 → R4 · exposed TRAIN · encoder/FSQ frozen",
+          "evidence_url": "https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/results/README.md",
+          "kind": "derived from recorded values"
+        },
+        {
+          "id": "WM-E01",
+          "value": "16,384",
+          "label": "retained dynamics updates",
+          "scope": "C3 → C4, one lineage · two active T4 ranks",
+          "evidence_url": "https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/RESEARCH_REPORT_EN.md",
+          "kind": "historically executed training"
+        },
+        {
+          "id": "WM-E02",
+          "value": "2.23M",
+          "label": "model parameters",
+          "scope": "2,230,475 total · experimental R4 + C3/C4",
+          "evidence_url": "https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/ARCHITECTURE.md",
+          "kind": "implemented source / recorded architecture"
+        },
+        {
+          "id": "WM-E03",
+          "value": "44.42",
+          "label": "frames / summed request-second",
+          "scope": "C4 · 1,760 frames / 39.622185622 s · 55 H32 requests · cold included",
+          "evidence_url": "https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/results/README.md",
+          "kind": "derived from recorded measurements"
+        }
+      ],
+      "evidence_links": [
+        {
+          "label": "Research Report En",
+          "url": "https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/RESEARCH_REPORT_EN.pdf",
+          "path": "docs/RESEARCH_REPORT_EN.pdf"
+        },
+        {
+          "label": "Implementation",
+          "url": "https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/IMPLEMENTATION.md",
+          "path": "docs/IMPLEMENTATION.md"
+        },
+        {
+          "label": "Source / Results",
+          "url": "https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/results/README.md",
+          "path": "results/README.md"
+        },
+        {
+          "label": "Research Brief En",
+          "url": "https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/RESEARCH_BRIEF_EN.pdf",
+          "path": "docs/RESEARCH_BRIEF_EN.pdf"
+        },
+        {
+          "label": "Architecture",
+          "url": "https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/ARCHITECTURE.md",
+          "path": "docs/ARCHITECTURE.md"
+        },
+        {
+          "label": "Evidence Access",
+          "url": "https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/EVIDENCE_ACCESS.md",
+          "path": "docs/EVIDENCE_ACCESS.md"
+        },
+        {
+          "label": "Reproducibility",
+          "url": "https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/REPRODUCIBILITY.md",
+          "path": "REPRODUCIBILITY.md"
+        },
+        {
+          "label": "Contributions And Provenance",
+          "url": "https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/CONTRIBUTIONS_AND_PROVENANCE.md",
+          "path": "docs/CONTRIBUTIONS_AND_PROVENANCE.md"
+        },
+        {
+          "label": "Claims Evidence Matrix",
+          "url": "https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/CLAIMS_EVIDENCE_MATRIX.md",
+          "path": "docs/CLAIMS_EVIDENCE_MATRIX.md"
+        },
+        {
+          "label": "Expansion Value Map",
+          "url": "https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/EXPANSION_VALUE_MAP.md",
+          "path": "docs/EXPANSION_VALUE_MAP.md"
+        }
+      ],
+      "evidence_artifacts": [
+        "Research Report En — docs/RESEARCH_REPORT_EN.pdf",
+        "Implementation — docs/IMPLEMENTATION.md",
+        "Source / Results — results/README.md",
+        "Research Brief En — docs/RESEARCH_BRIEF_EN.pdf",
+        "Architecture — docs/ARCHITECTURE.md",
+        "Evidence Access — docs/EVIDENCE_ACCESS.md",
+        "Reproducibility — REPRODUCIBILITY.md",
+        "Contributions And Provenance — docs/CONTRIBUTIONS_AND_PROVENANCE.md",
+        "Claims Evidence Matrix — docs/CLAIMS_EVIDENCE_MATRIX.md",
+        "Expansion Value Map — docs/EXPANSION_VALUE_MAP.md"
+      ],
+      "links": {
+        "code": "https://github.com/ezedeem223/object-aware-video-world-models",
+        "implementation": "https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/IMPLEMENTATION.md",
+        "evidence": "https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/RESEARCH_REPORT_EN.pdf",
+        "brief": "project_briefs/WORLD_MODELS_BRIEF.md"
+      },
+      "visual": {
+        "path": "world-models-overview.svg",
+        "alt": "Released schematic: observed frames and actions lead to parallel predicted IDs; generated IDs feed future context, while decoded RGB is output only.",
+        "caption": "Released architecture schematic · generated-ID recurrence",
+        "source_url": "https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/figures/overview.svg",
+        "rights": "Original released owner figure under retained MIT notice"
+      }
+    },
+    {
+      "id": "ecg",
+      "review_order": 2,
       "title": "Medical ECG Image-to-Signal Reconstruction Pipeline",
       "repository_url": "https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline",
       "domain": "Medical AI / Biomedical Signal Processing / Computer Vision",
-      "technical_stack": ["Python", "YOLO", "EfficientNet-B3 (SMP UNet)", "ResNet50 (SMP UNet)", "Viterbi trace extraction", "waveform calibration", "signal export"],
-      "role": "Flagship — most technically novel, highest academic depth",
-      "final_status": "Finalized with ECG Research Workbench Seed and full evidence pack",
+      "technical_stack": [
+        "Python",
+        "YOLO",
+        "EfficientNet-B3 (SMP UNet)",
+        "ResNet50 (SMP UNet)",
+        "Viterbi trace extraction",
+        "waveform calibration",
+        "signal export"
+      ],
+      "role": "Biomedical reconstruction and numerical vision",
+      "final_status": "Public source and evidence; execution and access scoped below.",
       "final_strengthening": [
-        "ECG runtime pipeline (YOLO → EffB3 primary → ResNet50 fallback → calibration → Viterbi → CSV export)",
+        "ECG runtime pipeline (YOLO → EffB3 primary or explicitly selected ResNet50 fallback → calibration → Viterbi → CSV export)",
         "ECG Research Workbench Seed with parametric synthetic ECG-like benchmark (generation, scoring, optional full-pipeline modes)",
         "Synthetic-only scoring utility (MAE, RMSE, SNR-like score)",
         "Basic QC checks (NaN/Inf, flatline, length, amplitude, lead count, inter-lead variance)",
         "Seed Failure Mode Atlas (5–8 conceptual failure categories)",
-        "Academic Research Brief (2–3 pages)",
+        "Academic Research Brief (Markdown; print page count not measured here)",
         "Pipeline Compatibility Max Pass and asset readiness inspector",
         "Synthetic-to-runtime compatibility tooling",
         "Optional full-pipeline smoke-test with SKIPPED_ASSETS_MISSING semantics",
         "Honest framing throughout: no clinical validation, no diagnostic claims"
       ],
       "evidence_artifacts": [
-        "tools/synthetic_benchmark/ — benchmark generation and scoring",
-        "tools/quality/ — QC checks and report generation",
-        "docs/research_pack/ — academic research brief, failure atlas, synthetic protocol, evaluation protocol, reproducibility checklist",
-        "benchmark_cases/seed/ — curated synthetic image-signal pairs",
-        "configs/models.yaml — verified model policy (EffB3 primary, ResNet50 fallback)",
-        "CITATION.cff — MIT license, version 0.1.0"
+        "Synthetic Benchmark Protocol — docs/research_pack/SYNTHETIC_BENCHMARK_PROTOCOL.md",
+        "Pipeline — src/ecg_digitizer/runtime/pipeline.py",
+        "Pipeline Compat — tools/pipeline_compat",
+        "Academic Research Brief — docs/research_pack/ACADEMIC_RESEARCH_BRIEF.md",
+        "Synthetic Benchmark Protocol — docs/research_pack/SYNTHETIC_BENCHMARK_PROTOCOL.md",
+        "Evaluation Protocol — docs/research_pack/EVALUATION_PROTOCOL.md",
+        "Failure Mode Atlas — docs/research_pack/FAILURE_MODE_ATLAS.md",
+        "Reproducibility Checklist — docs/research_pack/REPRODUCIBILITY_CHECKLIST.md",
+        "Ecg Pipeline Compatibility Runbook — docs/research_pack/ECG_PIPELINE_COMPATIBILITY_RUNBOOK.md",
+        "Pipeline Compatibility Protocol — docs/research_pack/PIPELINE_COMPATIBILITY_PROTOCOL.md"
       ],
       "safe_claims": [
         "Multi-stage ECG image-to-signal reconstruction pipeline: YOLO detection → EfficientNet-B3 U-Net segmentation → calibration → Viterbi trace extraction → validated waveform export",
@@ -51,25 +311,132 @@
         "PhysioNet or external ECG dataset comparisons (not in scope)",
         "Synthetic benchmark results presented as clinical evaluation"
       ],
-      "cv_positioning": "Flagship. ECG image-to-signal reconstruction pipeline with parametric synthetic benchmark, QC checks, failure mode atlas, and academic research brief. Demonstrates multi-stage pipeline design, evaluation methodology thinking, and research-honest framing.",
-      "next_phase": "Packaging only — GitHub profile highlight, CV bullets, research statement. No further repo hardening unless a specific defect is found.",
+      "cv_positioning": "Biomedical reconstruction and numerical vision",
+      "next_phase": "Open research questions are listed as future work; no unperformed result is implied.",
       "future_only_extensions": [
         "Real clinical ECG benchmark (requires paired image/signal data with data-use controls)",
         "Attention visualization over lead detection regions",
         "Extended failure mode atlas with real pipeline runs on edge cases",
         "Comparison against published ECG digitization methods (requires verified access)"
       ],
-      "source_confidence": "repo surface inspected — README, CITATION.cff, configs/models.yaml verified"
+      "source_confidence": "Source and recorded artifacts inspected at the exact revision; no new scientific experiment or model inference.",
+      "short_title": "ECG reconstruction",
+      "summary": "Reconstructing calibrated 12-lead ECG waveforms from scanned or photographed sheets through YOLO lead detection, attention-enhanced EfficientNet-B3 U-Net segmentation, a ResNet50 fallback and Viterbi-based numerical tracing. A synthetic research workbench integrates waveform scoring, quality control, failure analysis and runtime compatibility checks.",
+      "methods": [
+        "YOLO · 12 leads",
+        "EfficientNet-B3 U-Net + scSE",
+        "ResNet50 fallback",
+        "Calibration · Viterbi"
+      ],
+      "primary_contributions": [
+        "YOLO crop detection; EfficientNet-B3 U-Net with scSE as primary and an explicitly selected ResNet50 U-Net fallback, rather than a mandatory sequential segmentation cascade.",
+        "Sobel-projection grid calibration, probability-mask morphology and smoothness-penalized Viterbi extraction; Savitzky–Golay filtering, Butterworth/filtfilt baseline removal, Fourier resampling and Einthoven lead-consistency correction.",
+        "Strict 12-lead waveform validation and deterministic id,value CSV export through a typed/config-driven Python runtime, CLI and API.",
+        "Dual anchors: structural v57/notebook56 and performance v50/notebook49; archived notebooks preserve the lineage without silently redefining the default runtime.",
+        "Parametric synthetic ECG-like cases, MAE/RMSE/SNR-proxy scoring, QC for NaN/Inf, zeros/flatline, amplitude, length, lead count and inter-lead variance.",
+        "Failure Mode Atlas with eight conceptual categories; asset-readiness inspector, synthetic fixture adapter and optional smoke test with SKIPPED_ASSETS_MISSING semantics."
+      ],
+      "source_revision": "63763a50141d935704c677608eb9190f2372fdca",
+      "source_tree": "494418440bddb5f7ce7aa55a91f96c180e5a0fd6",
+      "verified_date": "2026-12-07",
+      "brief_path": "project_briefs/ECG_BRIEF.md",
+      "availability": "Public runtime and synthetic workbench; three Git LFS pointers declare checkpoints. Actual LFS downloads and loaded inference were not tested here; no patient data is distributed.",
+      "limitation": "Synthetic evaluation; no clinical validation or diagnostic accuracy claim.",
+      "execution_scope": "Historical scientific records and current source inspection only; portfolio software checks are separate.",
+      "scoped_license": "Existing source license and original third-party/data/model notices apply; linking an artifact does not relicense it.",
+      "metrics": [
+        {
+          "id": "ECG-M01",
+          "value": "12-lead",
+          "label": "calibrated waveform reconstruction",
+          "scope": "Image-to-signal pipeline + synthetic evaluation workbench",
+          "evidence_url": "https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/README.md",
+          "kind": "implemented source"
+        }
+      ],
+      "evidence_links": [
+        {
+          "label": "Synthetic Benchmark Protocol",
+          "url": "https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/docs/research_pack/SYNTHETIC_BENCHMARK_PROTOCOL.md",
+          "path": "docs/research_pack/SYNTHETIC_BENCHMARK_PROTOCOL.md"
+        },
+        {
+          "label": "Pipeline",
+          "url": "https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/src/ecg_digitizer/runtime/pipeline.py",
+          "path": "src/ecg_digitizer/runtime/pipeline.py"
+        },
+        {
+          "label": "Pipeline Compat",
+          "url": "https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/tree/63763a50141d935704c677608eb9190f2372fdca/tools/pipeline_compat",
+          "path": "tools/pipeline_compat"
+        },
+        {
+          "label": "Academic Research Brief",
+          "url": "https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/docs/research_pack/ACADEMIC_RESEARCH_BRIEF.md",
+          "path": "docs/research_pack/ACADEMIC_RESEARCH_BRIEF.md"
+        },
+        {
+          "label": "Synthetic Benchmark Protocol",
+          "url": "https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/docs/research_pack/SYNTHETIC_BENCHMARK_PROTOCOL.md",
+          "path": "docs/research_pack/SYNTHETIC_BENCHMARK_PROTOCOL.md"
+        },
+        {
+          "label": "Evaluation Protocol",
+          "url": "https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/docs/research_pack/EVALUATION_PROTOCOL.md",
+          "path": "docs/research_pack/EVALUATION_PROTOCOL.md"
+        },
+        {
+          "label": "Failure Mode Atlas",
+          "url": "https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/docs/research_pack/FAILURE_MODE_ATLAS.md",
+          "path": "docs/research_pack/FAILURE_MODE_ATLAS.md"
+        },
+        {
+          "label": "Reproducibility Checklist",
+          "url": "https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/docs/research_pack/REPRODUCIBILITY_CHECKLIST.md",
+          "path": "docs/research_pack/REPRODUCIBILITY_CHECKLIST.md"
+        },
+        {
+          "label": "Ecg Pipeline Compatibility Runbook",
+          "url": "https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/docs/research_pack/ECG_PIPELINE_COMPATIBILITY_RUNBOOK.md",
+          "path": "docs/research_pack/ECG_PIPELINE_COMPATIBILITY_RUNBOOK.md"
+        },
+        {
+          "label": "Pipeline Compatibility Protocol",
+          "url": "https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/docs/research_pack/PIPELINE_COMPATIBILITY_PROTOCOL.md",
+          "path": "docs/research_pack/PIPELINE_COMPATIBILITY_PROTOCOL.md"
+        }
+      ],
+      "links": {
+        "code": "https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline",
+        "implementation": "https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/src/ecg_digitizer/runtime/pipeline.py",
+        "evidence": "https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/docs/research_pack/SYNTHETIC_BENCHMARK_PROTOCOL.md",
+        "brief": "project_briefs/ECG_BRIEF.md"
+      },
+      "visual": {
+        "path": "ecg-overview.svg",
+        "alt": "Pipeline schematic: YOLO detection, primary or fallback segmenter, calibration, Viterbi trace and waveform export.",
+        "caption": "Source-based explanatory schematic · not a generated model output",
+        "source_url": "https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/src/ecg_digitizer/runtime/pipeline.py",
+        "rights": "Original portfolio schematic/plot; linked scientific evidence retains its terms."
+      }
     },
     {
       "id": "satellite",
-      "review_order": 2,
-      "title": "Satellite Land Classification with CNN and CNN-ViT Models",
+      "review_order": 3,
+      "title": "Satellite Agricultural Land Classification with CNNs and CNN–ViT Models",
       "repository_url": "https://github.com/ezedeem223/satellite-land-classification-cnn-vit",
       "domain": "Remote Sensing / Computer Vision / Model Comparison",
-      "technical_stack": ["Python", "Keras", "PyTorch", "CNN", "CNN-ViT hybrid", "satellite imagery", "comparative evaluation"],
-      "role": "Second strongest academic project — comparative architecture study for remote sensing",
-      "final_status": "Finalized with Satellite Research Evidence Pack",
+      "technical_stack": [
+        "Python",
+        "Keras",
+        "PyTorch",
+        "CNN",
+        "CNN-ViT hybrid",
+        "satellite imagery",
+        "comparative evaluation"
+      ],
+      "role": "Comparative architectures and cross-framework vision",
+      "final_status": "Public source and evidence; execution and access scoped below.",
       "final_strengthening": [
         "Satellite Research Evidence Pack",
         "Academic Research Brief",
@@ -85,9 +452,17 @@
         "No state-of-the-art claims; preserved/historical metrics only where appropriate"
       ],
       "evidence_artifacts": [
-        "docs/research_pack/ — academic brief, model comparison, metric provenance, limitation matrix, explainer, dataset card, explainability protocol, reproducibility checklist",
-        "results/ — preserved confusion matrices, ROC curves, comparison tables from Phase 4 evaluation",
-        "CITATION.cff — MIT license, version 1.0.0, dated 2026-04-21"
+        "Model Comparison — results/model_comparison.csv",
+        "Pytorch Vit — src/satellite_land_classification/pytorch_vit.py",
+        "Metric Provenance Matrix — docs/research_pack/METRIC_PROVENANCE_MATRIX.md",
+        "Academic Research Brief — docs/research_pack/ACADEMIC_RESEARCH_BRIEF.md",
+        "Model Comparison Brief — docs/research_pack/MODEL_COMPARISON_BRIEF.md",
+        "Metric Provenance Matrix — docs/research_pack/METRIC_PROVENANCE_MATRIX.md",
+        "Experiment Limitation Matrix — docs/research_pack/EXPERIMENT_LIMITATION_MATRIX.md",
+        "Cnn Vs Cnn Vit Explainer — docs/research_pack/CNN_VS_CNN_VIT_EXPLAINER.md",
+        "Dataset And Task Card — docs/research_pack/DATASET_AND_TASK_CARD.md",
+        "Explainability Protocol — docs/research_pack/EXPLAINABILITY_PROTOCOL.md",
+        "Reproducibility Checklist — docs/research_pack/REPRODUCIBILITY_CHECKLIST.md"
       ],
       "safe_claims": [
         "Binary land-use classification: class_0_non_agri vs class_1_agri from satellite imagery",
@@ -103,25 +478,304 @@
         "Fabricated attention maps (attention visualization is future-only unless genuine checkpoint outputs exist)",
         "Cross-dataset generalization claims"
       ],
-      "cv_positioning": "Second academic pillar. CNN vs CNN-ViT comparative study for agricultural satellite land classification; dual-framework (Keras, PyTorch); metric provenance matrix; experiment limitation matrix; preserved evaluation artifacts.",
-      "next_phase": "Packaging only — GitHub highlight, CV bullets. No further repo hardening unless defect found.",
+      "cv_positioning": "Comparative architectures and cross-framework vision",
+      "next_phase": "Open research questions are listed as future work; no unperformed result is implied.",
       "future_only_extensions": [
         "Attention visualization (only if existing checkpoint supports it without retraining)",
         "Multi-class land-use extension",
         "Multi-temporal analysis",
         "Cross-dataset validation study"
       ],
-      "source_confidence": "repo surface inspected — README, CITATION.cff, results/ directory structure verified"
+      "source_confidence": "Source and recorded artifacts inspected at the exact revision; no new scientific experiment or model inference.",
+      "short_title": "Satellite classification",
+      "summary": "Comparative agricultural/non-agricultural satellite-image classification across four CNN and CNN–ViT model/framework routes in TensorFlow/Keras and PyTorch, with convolutional feature extraction, Transformer-based global context modeling and preserved evaluation artifacts.",
+      "methods": [
+        "CNN baselines",
+        "CNN–ViT hybrids",
+        "TensorFlow/Keras",
+        "PyTorch"
+      ],
+      "primary_contributions": [
+        "Four maintained routes: Keras CNN, PyTorch CNN, Keras CNN–ViT and PyTorch CNN–ViT hybrid; binary class_0_non_agri versus class_1_agri.",
+        "Convolutional feature maps bridged to tokens, QKV multi-head self-attention and Transformer blocks; learned positional embeddings in the Keras hybrid.",
+        "Memory-versus-generator loading, tf.data mapping/cache/prefetch, Dataset/DataLoader, augmentation and explicit model/config/checkpoint interfaces.",
+        "Preserved confusion matrices, ROC curves, classification reports and per-framework comparison rows with metric/checkpoint provenance.",
+        "Architecture explainer, dataset/task card, explainability protocol, experiment limitation matrix, reproducibility checklist and source-level tests."
+      ],
+      "source_revision": "7c563a8a39429b02f298004df47f6d270a13d6cf",
+      "source_tree": "7be607809d352b3461b264367db1680f3e998f21",
+      "verified_date": "2026-12-07",
+      "brief_path": "project_briefs/SATELLITE_BRIEF.md",
+      "availability": "Public source and historical scalar/visual artifacts; image data and default training checkpoints are not bundled. Some archived evaluations refer to external pretrained checkpoints.",
+      "limitation": "Binary task and historical evaluation artifacts; no isolated causal attention gain or cross-dataset generalization.",
+      "execution_scope": "Historical scientific records and current source inspection only; portfolio software checks are separate.",
+      "scoped_license": "Existing source license and original third-party/data/model notices apply; linking an artifact does not relicense it.",
+      "metrics": [
+        {
+          "id": "SAT-M01",
+          "value": "4 routes",
+          "label": "CNN and CNN–ViT across two frameworks",
+          "scope": "TensorFlow/Keras and PyTorch · binary agricultural land classification",
+          "evidence_url": "https://github.com/ezedeem223/satellite-land-classification-cnn-vit/blob/7c563a8a39429b02f298004df47f6d270a13d6cf/results/model_comparison.csv",
+          "kind": "implemented source / stored comparison"
+        }
+      ],
+      "evidence_links": [
+        {
+          "label": "Model Comparison",
+          "url": "https://github.com/ezedeem223/satellite-land-classification-cnn-vit/blob/7c563a8a39429b02f298004df47f6d270a13d6cf/results/model_comparison.csv",
+          "path": "results/model_comparison.csv"
+        },
+        {
+          "label": "Pytorch Vit",
+          "url": "https://github.com/ezedeem223/satellite-land-classification-cnn-vit/blob/7c563a8a39429b02f298004df47f6d270a13d6cf/src/satellite_land_classification/pytorch_vit.py",
+          "path": "src/satellite_land_classification/pytorch_vit.py"
+        },
+        {
+          "label": "Metric Provenance Matrix",
+          "url": "https://github.com/ezedeem223/satellite-land-classification-cnn-vit/blob/7c563a8a39429b02f298004df47f6d270a13d6cf/docs/research_pack/METRIC_PROVENANCE_MATRIX.md",
+          "path": "docs/research_pack/METRIC_PROVENANCE_MATRIX.md"
+        },
+        {
+          "label": "Academic Research Brief",
+          "url": "https://github.com/ezedeem223/satellite-land-classification-cnn-vit/blob/7c563a8a39429b02f298004df47f6d270a13d6cf/docs/research_pack/ACADEMIC_RESEARCH_BRIEF.md",
+          "path": "docs/research_pack/ACADEMIC_RESEARCH_BRIEF.md"
+        },
+        {
+          "label": "Model Comparison Brief",
+          "url": "https://github.com/ezedeem223/satellite-land-classification-cnn-vit/blob/7c563a8a39429b02f298004df47f6d270a13d6cf/docs/research_pack/MODEL_COMPARISON_BRIEF.md",
+          "path": "docs/research_pack/MODEL_COMPARISON_BRIEF.md"
+        },
+        {
+          "label": "Metric Provenance Matrix",
+          "url": "https://github.com/ezedeem223/satellite-land-classification-cnn-vit/blob/7c563a8a39429b02f298004df47f6d270a13d6cf/docs/research_pack/METRIC_PROVENANCE_MATRIX.md",
+          "path": "docs/research_pack/METRIC_PROVENANCE_MATRIX.md"
+        },
+        {
+          "label": "Experiment Limitation Matrix",
+          "url": "https://github.com/ezedeem223/satellite-land-classification-cnn-vit/blob/7c563a8a39429b02f298004df47f6d270a13d6cf/docs/research_pack/EXPERIMENT_LIMITATION_MATRIX.md",
+          "path": "docs/research_pack/EXPERIMENT_LIMITATION_MATRIX.md"
+        },
+        {
+          "label": "Cnn Vs Cnn Vit Explainer",
+          "url": "https://github.com/ezedeem223/satellite-land-classification-cnn-vit/blob/7c563a8a39429b02f298004df47f6d270a13d6cf/docs/research_pack/CNN_VS_CNN_VIT_EXPLAINER.md",
+          "path": "docs/research_pack/CNN_VS_CNN_VIT_EXPLAINER.md"
+        },
+        {
+          "label": "Dataset And Task Card",
+          "url": "https://github.com/ezedeem223/satellite-land-classification-cnn-vit/blob/7c563a8a39429b02f298004df47f6d270a13d6cf/docs/research_pack/DATASET_AND_TASK_CARD.md",
+          "path": "docs/research_pack/DATASET_AND_TASK_CARD.md"
+        },
+        {
+          "label": "Explainability Protocol",
+          "url": "https://github.com/ezedeem223/satellite-land-classification-cnn-vit/blob/7c563a8a39429b02f298004df47f6d270a13d6cf/docs/research_pack/EXPLAINABILITY_PROTOCOL.md",
+          "path": "docs/research_pack/EXPLAINABILITY_PROTOCOL.md"
+        },
+        {
+          "label": "Reproducibility Checklist",
+          "url": "https://github.com/ezedeem223/satellite-land-classification-cnn-vit/blob/7c563a8a39429b02f298004df47f6d270a13d6cf/docs/research_pack/REPRODUCIBILITY_CHECKLIST.md",
+          "path": "docs/research_pack/REPRODUCIBILITY_CHECKLIST.md"
+        }
+      ],
+      "links": {
+        "code": "https://github.com/ezedeem223/satellite-land-classification-cnn-vit",
+        "implementation": "https://github.com/ezedeem223/satellite-land-classification-cnn-vit/blob/7c563a8a39429b02f298004df47f6d270a13d6cf/src/satellite_land_classification/pytorch_vit.py",
+        "evidence": "https://github.com/ezedeem223/satellite-land-classification-cnn-vit/blob/7c563a8a39429b02f298004df47f6d270a13d6cf/results/model_comparison.csv",
+        "brief": "project_briefs/SATELLITE_BRIEF.md"
+      },
+      "visual": {
+        "path": "satellite-overview.svg",
+        "alt": "Four-route schematic: CNN versus CNN–ViT hybrids implemented in TensorFlow/Keras and PyTorch.",
+        "caption": "Source-based explanatory schematic · not a generated model output",
+        "source_url": "https://github.com/ezedeem223/satellite-land-classification-cnn-vit/blob/7c563a8a39429b02f298004df47f6d270a13d6cf/src/satellite_land_classification/pytorch_vit.py",
+        "rights": "Original portfolio schematic/plot; linked scientific evidence retains its terms."
+      }
+    },
+    {
+      "id": "aircraft",
+      "review_order": 4,
+      "title": "Aircraft Damage Classification & Automated Report Generation with VGG16 and BLIP",
+      "repository_url": "https://github.com/ezedeem223/aircraft_damage_vgg16_blip",
+      "domain": "Computer Vision / Vision-Language Models / Inspection Workflows",
+      "technical_stack": [
+        "Python",
+        "VGG16",
+        "BLIP",
+        "transfer learning",
+        "captioning",
+        "report generation"
+      ],
+      "role": "Multimodal systems and inspection-support integration",
+      "final_status": "Public source and evidence; execution and access scoped below.",
+      "final_strengthening": [
+        "Aircraft Research Evidence Pack",
+        "Academic Research Brief",
+        "Model Card (with explicit human-review boundary and BLIP limitations)",
+        "Metric Provenance Matrix",
+        "Inspection Report Protocol",
+        "Vision-Language Limitations documentation",
+        "Failure Mode Matrix",
+        "Dataset and Task Card",
+        "Reproducibility Checklist",
+        "Validation tooling and tests",
+        "Explicit human-review boundary throughout",
+        "No aviation certification or production inspection claims"
+      ],
+      "evidence_artifacts": [
+        "Inspection Report Protocol — docs/research_pack/INSPECTION_REPORT_PROTOCOL.md",
+        "Report Generator — src/aircraft_damage/report_generator.py",
+        "Metrics — results/metrics.json",
+        "Academic Research Brief — docs/research_pack/ACADEMIC_RESEARCH_BRIEF.md",
+        "Model Card — docs/research_pack/MODEL_CARD.md",
+        "Metric Provenance Matrix — docs/research_pack/METRIC_PROVENANCE_MATRIX.md",
+        "Inspection Report Protocol — docs/research_pack/INSPECTION_REPORT_PROTOCOL.md",
+        "Vision Language Limitations — docs/research_pack/VISION_LANGUAGE_LIMITATIONS.md",
+        "Failure Mode Matrix — docs/research_pack/FAILURE_MODE_MATRIX.md",
+        "Dataset And Task Card — docs/research_pack/DATASET_AND_TASK_CARD.md",
+        "Reproducibility Checklist — docs/research_pack/REPRODUCIBILITY_CHECKLIST.md"
+      ],
+      "safe_claims": [
+        "VGG16 binary damage classification + BLIP captioning in a single inspection-support pipeline",
+        "Installable Python package (aircraft_damage) with config-driven scripts",
+        "Inspection-support workflow — assists human review, does not replace inspection judgment",
+        "BLIP generates generic captions without domain fine-tuning (explicit limitation)",
+        "BLIP assets download on first use (requires internet on first run)",
+        "Archived notebooks retained for provenance; not the maintained runtime surface"
+      ],
+      "unsafe_claims": [
+        "Aviation regulatory compliance (FAA, EASA, or any regulatory body)",
+        "Certified inspection tooling or safety-critical validation",
+        "BLIP fine-tuned on aircraft imagery (not implemented)",
+        "Fabricated BLIP report examples (must be genuine model outputs)"
+      ],
+      "cv_positioning": "Multimodal systems and inspection-support integration",
+      "next_phase": "Open research questions are listed as future work; no unperformed result is implied.",
+      "future_only_extensions": [
+        "Domain fine-tuning of BLIP on aircraft imagery (requires labeled aviation dataset)",
+        "Formal evaluation of BLIP report quality (precision, recall of damage descriptors)",
+        "Multi-class damage severity classification"
+      ],
+      "source_confidence": "Source and recorded artifacts inspected at the exact revision; no new scientific experiment or model inference.",
+      "short_title": "Aircraft inspection support",
+      "summary": "A multimodal inspection-support system combining VGG16 crack/dent classification with pretrained BLIP image captioning and structured reports, integrating TensorFlow and PyTorch behind a configurable Python interface.",
+      "methods": [
+        "Cross-framework integration",
+        "Vision-language generation",
+        "Structured reports",
+        "Human-review workflow"
+      ],
+      "primary_contributions": [
+        "VGG16 transfer-learning classifier for crack/dent labels coupled to pretrained BLIP caption and summary generation with structured human-review reports.",
+        "The archived BlipCaptionSummaryLayer bridges Keras to PyTorch through tf.py_function and tf.string; this historical bridge is distinguished from the maintained Python report-generator API.",
+        "Maintained lazy BLIP loading, automatic CPU/CUDA selection, explicit asset/error status and template fallbacks; config-driven CLI/API and Gradio with bounded config/classifier/report-generator instance caches.",
+        "Training/evaluation artifacts remain separate from pretrained-model integration; notebook cell48 records one 32-image evaluation step from a 50-image directory.",
+        "Inspection Report Protocol, model/task cards, vision-language limitations, failure matrix and reproducibility checklist; first-use BLIP assets require an external download."
+      ],
+      "source_revision": "6b327e767c0d3022f90fd5b8cf8cb7658c4aacd5",
+      "source_tree": "cdc4d0370ee7d1350ab7043474b16494565b8bda",
+      "verified_date": "2026-12-07",
+      "brief_path": "project_briefs/AIRCRAFT_BRIEF.md",
+      "availability": "Public installable source, configs and archived outputs; classifier checkpoint absent. BLIP pretrained assets download on first use and were not downloaded here.",
+      "limitation": "Inspection support with human review. BLIP is pretrained, not domain-fine-tuned; the classifier checkpoint is not bundled.",
+      "execution_scope": "Historical scientific records and current source inspection only; portfolio software checks are separate.",
+      "scoped_license": "Existing source license and original third-party/data/model notices apply; linking an artifact does not relicense it.",
+      "metrics": [
+        {
+          "id": "AIR-M01",
+          "value": "VGG16 + BLIP",
+          "label": "classifier-to-report interface",
+          "scope": "Cross-framework integration · pretrained captioner · human review",
+          "evidence_url": "https://github.com/ezedeem223/aircraft_damage_vgg16_blip/blob/6b327e767c0d3022f90fd5b8cf8cb7658c4aacd5/src/aircraft_damage/report_generator.py",
+          "kind": "implemented source"
+        }
+      ],
+      "evidence_links": [
+        {
+          "label": "Inspection Report Protocol",
+          "url": "https://github.com/ezedeem223/aircraft_damage_vgg16_blip/blob/6b327e767c0d3022f90fd5b8cf8cb7658c4aacd5/docs/research_pack/INSPECTION_REPORT_PROTOCOL.md",
+          "path": "docs/research_pack/INSPECTION_REPORT_PROTOCOL.md"
+        },
+        {
+          "label": "Report Generator",
+          "url": "https://github.com/ezedeem223/aircraft_damage_vgg16_blip/blob/6b327e767c0d3022f90fd5b8cf8cb7658c4aacd5/src/aircraft_damage/report_generator.py",
+          "path": "src/aircraft_damage/report_generator.py"
+        },
+        {
+          "label": "Metrics",
+          "url": "https://github.com/ezedeem223/aircraft_damage_vgg16_blip/blob/6b327e767c0d3022f90fd5b8cf8cb7658c4aacd5/results/metrics.json",
+          "path": "results/metrics.json"
+        },
+        {
+          "label": "Academic Research Brief",
+          "url": "https://github.com/ezedeem223/aircraft_damage_vgg16_blip/blob/6b327e767c0d3022f90fd5b8cf8cb7658c4aacd5/docs/research_pack/ACADEMIC_RESEARCH_BRIEF.md",
+          "path": "docs/research_pack/ACADEMIC_RESEARCH_BRIEF.md"
+        },
+        {
+          "label": "Model Card",
+          "url": "https://github.com/ezedeem223/aircraft_damage_vgg16_blip/blob/6b327e767c0d3022f90fd5b8cf8cb7658c4aacd5/docs/research_pack/MODEL_CARD.md",
+          "path": "docs/research_pack/MODEL_CARD.md"
+        },
+        {
+          "label": "Metric Provenance Matrix",
+          "url": "https://github.com/ezedeem223/aircraft_damage_vgg16_blip/blob/6b327e767c0d3022f90fd5b8cf8cb7658c4aacd5/docs/research_pack/METRIC_PROVENANCE_MATRIX.md",
+          "path": "docs/research_pack/METRIC_PROVENANCE_MATRIX.md"
+        },
+        {
+          "label": "Inspection Report Protocol",
+          "url": "https://github.com/ezedeem223/aircraft_damage_vgg16_blip/blob/6b327e767c0d3022f90fd5b8cf8cb7658c4aacd5/docs/research_pack/INSPECTION_REPORT_PROTOCOL.md",
+          "path": "docs/research_pack/INSPECTION_REPORT_PROTOCOL.md"
+        },
+        {
+          "label": "Vision Language Limitations",
+          "url": "https://github.com/ezedeem223/aircraft_damage_vgg16_blip/blob/6b327e767c0d3022f90fd5b8cf8cb7658c4aacd5/docs/research_pack/VISION_LANGUAGE_LIMITATIONS.md",
+          "path": "docs/research_pack/VISION_LANGUAGE_LIMITATIONS.md"
+        },
+        {
+          "label": "Failure Mode Matrix",
+          "url": "https://github.com/ezedeem223/aircraft_damage_vgg16_blip/blob/6b327e767c0d3022f90fd5b8cf8cb7658c4aacd5/docs/research_pack/FAILURE_MODE_MATRIX.md",
+          "path": "docs/research_pack/FAILURE_MODE_MATRIX.md"
+        },
+        {
+          "label": "Dataset And Task Card",
+          "url": "https://github.com/ezedeem223/aircraft_damage_vgg16_blip/blob/6b327e767c0d3022f90fd5b8cf8cb7658c4aacd5/docs/research_pack/DATASET_AND_TASK_CARD.md",
+          "path": "docs/research_pack/DATASET_AND_TASK_CARD.md"
+        },
+        {
+          "label": "Reproducibility Checklist",
+          "url": "https://github.com/ezedeem223/aircraft_damage_vgg16_blip/blob/6b327e767c0d3022f90fd5b8cf8cb7658c4aacd5/docs/research_pack/REPRODUCIBILITY_CHECKLIST.md",
+          "path": "docs/research_pack/REPRODUCIBILITY_CHECKLIST.md"
+        }
+      ],
+      "links": {
+        "code": "https://github.com/ezedeem223/aircraft_damage_vgg16_blip",
+        "implementation": "https://github.com/ezedeem223/aircraft_damage_vgg16_blip/blob/6b327e767c0d3022f90fd5b8cf8cb7658c4aacd5/src/aircraft_damage/report_generator.py",
+        "evidence": "https://github.com/ezedeem223/aircraft_damage_vgg16_blip/blob/6b327e767c0d3022f90fd5b8cf8cb7658c4aacd5/docs/research_pack/INSPECTION_REPORT_PROTOCOL.md",
+        "brief": "project_briefs/AIRCRAFT_BRIEF.md"
+      },
+      "visual": {
+        "path": "aircraft-overview.svg",
+        "alt": "Inspection-support schematic: VGG16 class and pretrained BLIP text combine in a human-reviewed report.",
+        "caption": "Source-based explanatory schematic · not a generated model output",
+        "source_url": "https://github.com/ezedeem223/aircraft_damage_vgg16_blip/blob/6b327e767c0d3022f90fd5b8cf8cb7658c4aacd5/src/aircraft_damage/report_generator.py",
+        "rights": "Original portfolio schematic/plot; linked scientific evidence retains its terms."
+      }
     },
     {
       "id": "waste",
-      "review_order": 3,
-      "title": "Waste Classification using Transfer Learning",
+      "review_order": 5,
+      "title": "Waste Classification with VGG16 Transfer Learning",
       "repository_url": "https://github.com/ezedeem223/waste-classification-transfer-learning",
       "domain": "Computer Vision / Transfer Learning / Sustainability",
-      "technical_stack": ["Python", "VGG16", "TensorFlow 2.17.0", "transfer learning", "predict.py", "bundled checkpoint"],
-      "role": "Strongest usable model-release project — bundled checkpoint with direct predict.py inference",
-      "final_status": "Finalized with Waste Model Release Evidence Pack",
+      "technical_stack": [
+        "Python",
+        "VGG16",
+        "TensorFlow 2.17.0",
+        "transfer learning",
+        "predict.py",
+        "bundled checkpoint"
+      ],
+      "role": "Transfer learning and direct model delivery",
+      "final_status": "Public source and evidence; execution and access scoped below.",
       "final_strengthening": [
         "Waste Model Release Evidence Pack",
         "Academic Research Brief",
@@ -141,10 +795,21 @@
         "No measured environmental-impact claims; no production recycling-facility claims"
       ],
       "evidence_artifacts": [
-        "models/vgg16_waste_classifier.keras — bundled checkpoint confirmed",
-        "predict.py — direct inference (150×150 input, Organic/Recyclable classes)",
-        "docs/research_pack/ or equivalent — model card, release card, metric provenance, limitation documentation",
-        "notebooks/main.ipynb — stored training/evaluation outputs (provenance source for metrics)"
+        "Checkpoint And Inference Card — docs/research_pack/CHECKPOINT_AND_INFERENCE_CARD.md",
+        "Predict — predict.py",
+        "Vgg16 Waste Classifier — models/vgg16_waste_classifier.keras",
+        "Academic Research Brief — docs/research_pack/ACADEMIC_RESEARCH_BRIEF.md",
+        "Model Card — docs/research_pack/MODEL_CARD.md",
+        "Model Release Card — docs/research_pack/MODEL_RELEASE_CARD.md",
+        "Checkpoint And Inference Card — docs/research_pack/CHECKPOINT_AND_INFERENCE_CARD.md",
+        "Metric Provenance Matrix — docs/research_pack/METRIC_PROVENANCE_MATRIX.md",
+        "Dataset And Task Card — docs/research_pack/DATASET_AND_TASK_CARD.md",
+        "Sustainability Use Case Boundary — docs/research_pack/SUSTAINABILITY_USE_CASE_BOUNDARY.md",
+        "Failure Mode Matrix — docs/research_pack/FAILURE_MODE_MATRIX.md",
+        "Calibration And Thresholding Protocol — docs/research_pack/CALIBRATION_AND_THRESHOLDING_PROTOCOL.md",
+        "Interpretability Protocol — docs/research_pack/INTERPRETABILITY_PROTOCOL.md",
+        "Inference Reproducibility Guide — docs/research_pack/INFERENCE_REPRODUCIBILITY_GUIDE.md",
+        "Reproducibility Checklist — docs/research_pack/REPRODUCIBILITY_CHECKLIST.md"
       ],
       "safe_claims": [
         "VGG16 fine-tuned binary classifier: Organic (O) vs Recyclable (R)",
@@ -161,76 +826,155 @@
         "Metrics stated without stored-notebook-outputs provenance caveat",
         "Generalization beyond training distribution without further evaluation"
       ],
-      "cv_positioning": "Strongest direct-inference project. Bundled VGG16 checkpoint with predict.py; verified test accuracy 0.83 (stored notebook outputs); model release evidence pack; sustainability framing with explicit use-case boundaries.",
-      "next_phase": "Packaging only — GitHub highlight, CV bullets. Cleanest direct-inference project in portfolio.",
+      "cv_positioning": "Transfer learning and direct model delivery",
+      "next_phase": "Open research questions are listed as future work; no unperformed result is implied.",
       "future_only_extensions": [
         "Multi-class waste extension",
         "Domain adaptation to different waste imagery",
         "Model compression for edge deployment",
         "Fresh benchmark rerun with current dataset if available"
       ],
-      "source_confidence": "repo surface inspected — README, predict.py, stored metrics from notebook outputs verified"
-    },
-    {
-      "id": "aircraft",
-      "review_order": 4,
-      "title": "Aircraft Damage Classification and Report Generation using VGG16 and BLIP",
-      "repository_url": "https://github.com/ezedeem223/aircraft_damage_vgg16_blip",
-      "domain": "Computer Vision / Vision-Language Models / Inspection Workflows",
-      "technical_stack": ["Python", "VGG16", "BLIP", "transfer learning", "captioning", "report generation"],
-      "role": "Applied CV + vision-language breadth — multimodal inspection-support workflow",
-      "final_status": "Finalized with Aircraft Research Evidence Pack",
-      "final_strengthening": [
-        "Aircraft Research Evidence Pack",
-        "Academic Research Brief",
-        "Model Card (with explicit human-review boundary and BLIP limitations)",
-        "Metric Provenance Matrix",
-        "Inspection Report Protocol",
-        "Vision-Language Limitations documentation",
-        "Failure Mode Matrix",
-        "Dataset and Task Card",
-        "Reproducibility Checklist",
-        "Validation tooling and tests",
-        "Explicit human-review boundary throughout",
-        "No aviation certification or production inspection claims"
+      "source_confidence": "Source and recorded artifacts inspected at the exact revision; no new scientific experiment or model inference.",
+      "short_title": "Waste classification",
+      "summary": "Organic-versus-recyclable image classification using frozen-backbone and selectively fine-tuned VGG16. The recorded test comparison improved from 79% to 83% on the same 100-image subset; the trained checkpoint and direct predict.py inference entry point are included.",
+      "methods": [
+        "ImageNet VGG16",
+        "Selective fine-tuning",
+        "Released checkpoint",
+        "Direct prediction"
       ],
-      "evidence_artifacts": [
-        "scripts/run_demo.py, scripts/run_predict.py — confirmed runnable scripts",
-        "results/sample_predictions/notebook_sample_prediction.png — existing sample output",
-        "docs/research_pack/ or equivalent — model card, inspection protocol, VL limitations, failure modes"
+      "primary_contributions": [
+        "ImageNet VGG16 feature extraction and selective fine-tuning from block5_conv3 with a custom dense/dropout binary head.",
+        "150×150 RGB input and 1/255 rescaling; augmentation, RMSprop, custom callback/exponential learning-rate schedule, validation-loss checkpointing and configured early stopping.",
+        "Recorded frozen-backbone versus fine-tuned comparison on a common 100-image test subset; per-class precision, recall and F1 remain in the evidence pack.",
+        "Bundled 104,061,021-byte .keras checkpoint and direct predict.py interface returning Organic/Recyclable probabilities without retraining.",
+        "Model release/checkpoint cards, inference reproducibility guide, calibration/thresholding and interpretability protocols, failure matrix, task card and sustainability boundary; historical tests are not new inference validation."
       ],
-      "safe_claims": [
-        "VGG16 binary damage classification + BLIP captioning in a single inspection-support pipeline",
-        "Installable Python package (aircraft_damage) with config-driven scripts",
-        "Inspection-support workflow — assists human review, does not replace inspection judgment",
-        "BLIP generates generic captions without domain fine-tuning (explicit limitation)",
-        "BLIP assets download on first use (requires internet on first run)",
-        "Archived notebooks retained for provenance; not the maintained runtime surface"
+      "source_revision": "322a36ef33558a32a9bfc3203efe402c15383d33",
+      "source_tree": "7544b7c0cd6fb9f7b7c6ff8e9107f77dc5ed9c78",
+      "verified_date": "2026-12-07",
+      "brief_path": "project_briefs/WASTE_BRIEF.md",
+      "availability": "Public checkpoint is a full tracked Git blob, not an LFS pointer; anonymous headers report 104,061,021 bytes. Prediction code is public; model not downloaded or loaded for this portfolio.",
+      "limitation": "Historical stored outputs · same 100 test images (50 per class). No industrial deployment or measured environmental-impact claim.",
+      "execution_scope": "Historical scientific records and current source inspection only; portfolio software checks are separate.",
+      "scoped_license": "Existing source license and original third-party/data/model notices apply; linking an artifact does not relicense it.",
+      "metrics": [
+        {
+          "id": "WASTE-R01",
+          "value": "79% → 83%",
+          "label": "recorded test accuracy",
+          "scope": "Historical stored outputs · same 100 test images (50 per class)",
+          "evidence_url": "https://github.com/ezedeem223/waste-classification-transfer-learning/blob/322a36ef33558a32a9bfc3203efe402c15383d33/docs/research_pack/METRIC_PROVENANCE_MATRIX.md",
+          "kind": "stored evaluation"
+        }
       ],
-      "unsafe_claims": [
-        "Aviation regulatory compliance (FAA, EASA, or any regulatory body)",
-        "Certified inspection tooling or safety-critical validation",
-        "BLIP fine-tuned on aircraft imagery (not implemented)",
-        "Fabricated BLIP report examples (must be genuine model outputs)"
+      "evidence_links": [
+        {
+          "label": "Checkpoint And Inference Card",
+          "url": "https://github.com/ezedeem223/waste-classification-transfer-learning/blob/322a36ef33558a32a9bfc3203efe402c15383d33/docs/research_pack/CHECKPOINT_AND_INFERENCE_CARD.md",
+          "path": "docs/research_pack/CHECKPOINT_AND_INFERENCE_CARD.md"
+        },
+        {
+          "label": "Predict",
+          "url": "https://github.com/ezedeem223/waste-classification-transfer-learning/blob/322a36ef33558a32a9bfc3203efe402c15383d33/predict.py",
+          "path": "predict.py"
+        },
+        {
+          "label": "Vgg16 Waste Classifier",
+          "url": "https://github.com/ezedeem223/waste-classification-transfer-learning/blob/322a36ef33558a32a9bfc3203efe402c15383d33/models/vgg16_waste_classifier.keras",
+          "path": "models/vgg16_waste_classifier.keras"
+        },
+        {
+          "label": "Academic Research Brief",
+          "url": "https://github.com/ezedeem223/waste-classification-transfer-learning/blob/322a36ef33558a32a9bfc3203efe402c15383d33/docs/research_pack/ACADEMIC_RESEARCH_BRIEF.md",
+          "path": "docs/research_pack/ACADEMIC_RESEARCH_BRIEF.md"
+        },
+        {
+          "label": "Model Card",
+          "url": "https://github.com/ezedeem223/waste-classification-transfer-learning/blob/322a36ef33558a32a9bfc3203efe402c15383d33/docs/research_pack/MODEL_CARD.md",
+          "path": "docs/research_pack/MODEL_CARD.md"
+        },
+        {
+          "label": "Model Release Card",
+          "url": "https://github.com/ezedeem223/waste-classification-transfer-learning/blob/322a36ef33558a32a9bfc3203efe402c15383d33/docs/research_pack/MODEL_RELEASE_CARD.md",
+          "path": "docs/research_pack/MODEL_RELEASE_CARD.md"
+        },
+        {
+          "label": "Checkpoint And Inference Card",
+          "url": "https://github.com/ezedeem223/waste-classification-transfer-learning/blob/322a36ef33558a32a9bfc3203efe402c15383d33/docs/research_pack/CHECKPOINT_AND_INFERENCE_CARD.md",
+          "path": "docs/research_pack/CHECKPOINT_AND_INFERENCE_CARD.md"
+        },
+        {
+          "label": "Metric Provenance Matrix",
+          "url": "https://github.com/ezedeem223/waste-classification-transfer-learning/blob/322a36ef33558a32a9bfc3203efe402c15383d33/docs/research_pack/METRIC_PROVENANCE_MATRIX.md",
+          "path": "docs/research_pack/METRIC_PROVENANCE_MATRIX.md"
+        },
+        {
+          "label": "Dataset And Task Card",
+          "url": "https://github.com/ezedeem223/waste-classification-transfer-learning/blob/322a36ef33558a32a9bfc3203efe402c15383d33/docs/research_pack/DATASET_AND_TASK_CARD.md",
+          "path": "docs/research_pack/DATASET_AND_TASK_CARD.md"
+        },
+        {
+          "label": "Sustainability Use Case Boundary",
+          "url": "https://github.com/ezedeem223/waste-classification-transfer-learning/blob/322a36ef33558a32a9bfc3203efe402c15383d33/docs/research_pack/SUSTAINABILITY_USE_CASE_BOUNDARY.md",
+          "path": "docs/research_pack/SUSTAINABILITY_USE_CASE_BOUNDARY.md"
+        },
+        {
+          "label": "Failure Mode Matrix",
+          "url": "https://github.com/ezedeem223/waste-classification-transfer-learning/blob/322a36ef33558a32a9bfc3203efe402c15383d33/docs/research_pack/FAILURE_MODE_MATRIX.md",
+          "path": "docs/research_pack/FAILURE_MODE_MATRIX.md"
+        },
+        {
+          "label": "Calibration And Thresholding Protocol",
+          "url": "https://github.com/ezedeem223/waste-classification-transfer-learning/blob/322a36ef33558a32a9bfc3203efe402c15383d33/docs/research_pack/CALIBRATION_AND_THRESHOLDING_PROTOCOL.md",
+          "path": "docs/research_pack/CALIBRATION_AND_THRESHOLDING_PROTOCOL.md"
+        },
+        {
+          "label": "Interpretability Protocol",
+          "url": "https://github.com/ezedeem223/waste-classification-transfer-learning/blob/322a36ef33558a32a9bfc3203efe402c15383d33/docs/research_pack/INTERPRETABILITY_PROTOCOL.md",
+          "path": "docs/research_pack/INTERPRETABILITY_PROTOCOL.md"
+        },
+        {
+          "label": "Inference Reproducibility Guide",
+          "url": "https://github.com/ezedeem223/waste-classification-transfer-learning/blob/322a36ef33558a32a9bfc3203efe402c15383d33/docs/research_pack/INFERENCE_REPRODUCIBILITY_GUIDE.md",
+          "path": "docs/research_pack/INFERENCE_REPRODUCIBILITY_GUIDE.md"
+        },
+        {
+          "label": "Reproducibility Checklist",
+          "url": "https://github.com/ezedeem223/waste-classification-transfer-learning/blob/322a36ef33558a32a9bfc3203efe402c15383d33/docs/research_pack/REPRODUCIBILITY_CHECKLIST.md",
+          "path": "docs/research_pack/REPRODUCIBILITY_CHECKLIST.md"
+        }
       ],
-      "cv_positioning": "Applied multimodal breadth. VGG16 + BLIP inspection-support pipeline; installable Python project; research evidence pack with explicit human-review boundary and VL limitations documentation.",
-      "next_phase": "Packaging only — GitHub highlight, CV bullets.",
-      "future_only_extensions": [
-        "Domain fine-tuning of BLIP on aircraft imagery (requires labeled aviation dataset)",
-        "Formal evaluation of BLIP report quality (precision, recall of damage descriptors)",
-        "Multi-class damage severity classification"
-      ],
-      "source_confidence": "repo surface inspected — README, scripts, results/sample_predictions/ directory verified"
+      "links": {
+        "code": "https://github.com/ezedeem223/waste-classification-transfer-learning",
+        "implementation": "https://github.com/ezedeem223/waste-classification-transfer-learning/blob/322a36ef33558a32a9bfc3203efe402c15383d33/predict.py",
+        "evidence": "https://github.com/ezedeem223/waste-classification-transfer-learning/blob/322a36ef33558a32a9bfc3203efe402c15383d33/docs/research_pack/CHECKPOINT_AND_INFERENCE_CARD.md",
+        "brief": "project_briefs/WASTE_BRIEF.md"
+      },
+      "visual": {
+        "path": "waste-overview.svg",
+        "alt": "Historical stored accuracy comparison: frozen-backbone79percent and fine-tuned83percent on the same100test images.",
+        "caption": "Historical stored result · 100 test images, 50 per class",
+        "source_url": "https://github.com/ezedeem223/waste-classification-transfer-learning/blob/322a36ef33558a32a9bfc3203efe402c15383d33/predict.py",
+        "rights": "Original portfolio schematic/plot; linked scientific evidence retains its terms."
+      }
     },
     {
       "id": "rainfall",
-      "review_order": 5,
+      "review_order": 6,
       "title": "Rainfall Prediction in Australia using Classical Machine Learning",
       "repository_url": "https://github.com/ezedeem223/rainfall-prediction-classifier",
       "domain": "Tabular ML / Environmental Prediction / Classical Machine Learning",
-      "technical_stack": ["Python", "Logistic Regression", "Random Forest", "XGBoost", "scikit-learn", "train/evaluate/predict pipeline"],
-      "role": "Tabular/environmental ML breadth — methodology range outside computer vision",
-      "final_status": "Finalized with Rainfall Research Evidence Pack",
+      "technical_stack": [
+        "Python",
+        "Logistic Regression",
+        "Random Forest",
+        "XGBoost",
+        "scikit-learn",
+        "train/evaluate/predict pipeline"
+      ],
+      "role": "Statistical modeling, data engineering and evaluation methodology",
+      "final_status": "Public source and evidence; execution and access scoped below.",
       "final_strengthening": [
         "Rainfall Research Evidence Pack",
         "Academic Research Brief",
@@ -248,11 +992,19 @@
         "No operational forecasting-service claims"
       ],
       "evidence_artifacts": [
-        "results/feature_importance.png — preserved from original workflow (already exists)",
-        "results/metrics.json — historical metrics (LR 0.8424, RF 0.8428, XGBoost 0.8519)",
-        "results/model_comparison.csv — labeled as original README-reported metrics",
-        "results/confusion_matrix.png, results/logistic_regression_confusion_matrix.png",
-        "CITATION.cff — confirmed present"
+        "Leakage And Split Risk Audit — docs/research_pack/LEAKAGE_AND_SPLIT_RISK_AUDIT.md",
+        "Train — src/rainfall_prediction/train.py",
+        "Metrics — results/metrics.json",
+        "Academic Research Brief — docs/research_pack/ACADEMIC_RESEARCH_BRIEF.md",
+        "Model Card — docs/research_pack/MODEL_CARD.md",
+        "Metric Provenance Matrix — docs/research_pack/METRIC_PROVENANCE_MATRIX.md",
+        "Dataset And Task Card — docs/research_pack/DATASET_AND_TASK_CARD.md",
+        "Temporal Validation Protocol — docs/research_pack/TEMPORAL_VALIDATION_PROTOCOL.md",
+        "Leakage And Split Risk Audit — docs/research_pack/LEAKAGE_AND_SPLIT_RISK_AUDIT.md",
+        "Interpretability Protocol — docs/research_pack/INTERPRETABILITY_PROTOCOL.md",
+        "Calibration And Thresholding Protocol — docs/research_pack/CALIBRATION_AND_THRESHOLDING_PROTOCOL.md",
+        "Error Analysis Playbook — docs/research_pack/ERROR_ANALYSIS_PLAYBOOK.md",
+        "Reproducibility Checklist — docs/research_pack/REPRODUCIBILITY_CHECKLIST.md"
       ],
       "safe_claims": [
         "Logistic Regression, Random Forest, and XGBoost comparison for binary rainfall prediction (RainTomorrow yes/no)",
@@ -261,7 +1013,7 @@
         "XGBoost provenance caveat: cells not in current tracked notebook",
         "feature_importance.png preserved from original workflow in results/",
         "Temporal validation protocol documenting time-leakage risk in random train/test splits",
-        "Leakage and split risk audit completed"
+        "Leakage and split risk audit documentation completed; temporally held-out evaluation remains future work"
       ],
       "unsafe_claims": [
         "Operational weather forecasting service or API",
@@ -269,14 +1021,128 @@
         "Metrics stated without historical-metrics-preserved-during-refactor caveat",
         "XGBoost metrics stated without provenance caveat"
       ],
-      "cv_positioning": "Tabular ML breadth. Multi-model comparison (LR, RF, XGBoost); historical metric provenance matrix; temporal validation protocol; leakage audit; interpretability protocol — demonstrates methodology range outside deep learning.",
-      "next_phase": "Packaging only — GitHub highlight, CV bullets.",
+      "cv_positioning": "Statistical modeling, data engineering and evaluation methodology",
+      "next_phase": "Open research questions are listed as future work; no unperformed result is implied.",
       "future_only_extensions": [
         "Fresh training rerun with weatherAUS.csv if dataset available (replaces historical metrics)",
         "Deep learning baseline comparison",
         "Temporal cross-validation to address leakage risk"
       ],
-      "source_confidence": "repo surface inspected — README, metrics.json, model_comparison.csv, results/ structure verified"
+      "source_confidence": "Source and recorded artifacts inspected at the exact revision; no new scientific experiment or model inference.",
+      "short_title": "Rainfall prediction",
+      "summary": "Australian next-day rainfall classification (RainTomorrow) using Logistic Regression, Random Forest and XGBoost, with structured preprocessing, model selection, packaged training/inference interfaces and a documented temporal-split and leakage-risk audit.",
+      "methods": [
+        "Statistical ML",
+        "Feature pipelines",
+        "Hyperparameter search",
+        "Validation methodology"
+      ],
+      "primary_contributions": [
+        "Australian RainTomorrow task with a separately documented Melbourne-area same-day archived notebook variant.",
+        "Date-to-season features, missing-value handling, numerical StandardScaler and categorical OneHotEncoder in a ColumnTransformer/Pipeline, with unknown-category behavior explicit.",
+        "Logistic Regression, Random Forest and XGBoost interfaces; 32 configured grid combinations with five folds, not a newly executed 160-fit claim.",
+        "Joblib model bundle preserves the fitted pipeline, target encoder and input feature contract; CSV/JSON prediction supports class probabilities.",
+        "Separate original README metrics and confusion-matrix-derived metrics; RF overfitting, missing archived XGBoost training cells and temporal leakage risks retained.",
+        "Feature-importance artifact, interpretability and calibration/thresholding protocols, Error Analysis Playbook, temporal-validation protocol and leakage/split risk audit."
+      ],
+      "source_revision": "12edc03ce8b3c664af731abc087b718014222eae",
+      "source_tree": "cc4d649c667d331bbd5b38732a5cd6f3f21f74e1",
+      "verified_date": "2026-12-07",
+      "brief_path": "project_briefs/RAINFALL_BRIEF.md",
+      "availability": "Public package, configs and historical outputs; no raw weather dataset or default trained joblib checkpoint is bundled.",
+      "limitation": "Historical metrics and documented protocols; temporal validation has not been demonstrated by the preserved runs.",
+      "execution_scope": "Historical scientific records and current source inspection only; portfolio software checks are separate.",
+      "scoped_license": "Existing source license and original third-party/data/model notices apply; linking an artifact does not relicense it.",
+      "metrics": [
+        {
+          "id": "RAIN-M01",
+          "value": "32 × 5",
+          "label": "configured search combinations × folds",
+          "scope": "Source configuration · not a newly executed search",
+          "evidence_url": "https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/configs/train.yaml",
+          "kind": "implemented / configured search"
+        }
+      ],
+      "evidence_links": [
+        {
+          "label": "Leakage And Split Risk Audit",
+          "url": "https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/docs/research_pack/LEAKAGE_AND_SPLIT_RISK_AUDIT.md",
+          "path": "docs/research_pack/LEAKAGE_AND_SPLIT_RISK_AUDIT.md"
+        },
+        {
+          "label": "Train",
+          "url": "https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/src/rainfall_prediction/train.py",
+          "path": "src/rainfall_prediction/train.py"
+        },
+        {
+          "label": "Metrics",
+          "url": "https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/results/metrics.json",
+          "path": "results/metrics.json"
+        },
+        {
+          "label": "Academic Research Brief",
+          "url": "https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/docs/research_pack/ACADEMIC_RESEARCH_BRIEF.md",
+          "path": "docs/research_pack/ACADEMIC_RESEARCH_BRIEF.md"
+        },
+        {
+          "label": "Model Card",
+          "url": "https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/docs/research_pack/MODEL_CARD.md",
+          "path": "docs/research_pack/MODEL_CARD.md"
+        },
+        {
+          "label": "Metric Provenance Matrix",
+          "url": "https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/docs/research_pack/METRIC_PROVENANCE_MATRIX.md",
+          "path": "docs/research_pack/METRIC_PROVENANCE_MATRIX.md"
+        },
+        {
+          "label": "Dataset And Task Card",
+          "url": "https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/docs/research_pack/DATASET_AND_TASK_CARD.md",
+          "path": "docs/research_pack/DATASET_AND_TASK_CARD.md"
+        },
+        {
+          "label": "Temporal Validation Protocol",
+          "url": "https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/docs/research_pack/TEMPORAL_VALIDATION_PROTOCOL.md",
+          "path": "docs/research_pack/TEMPORAL_VALIDATION_PROTOCOL.md"
+        },
+        {
+          "label": "Leakage And Split Risk Audit",
+          "url": "https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/docs/research_pack/LEAKAGE_AND_SPLIT_RISK_AUDIT.md",
+          "path": "docs/research_pack/LEAKAGE_AND_SPLIT_RISK_AUDIT.md"
+        },
+        {
+          "label": "Interpretability Protocol",
+          "url": "https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/docs/research_pack/INTERPRETABILITY_PROTOCOL.md",
+          "path": "docs/research_pack/INTERPRETABILITY_PROTOCOL.md"
+        },
+        {
+          "label": "Calibration And Thresholding Protocol",
+          "url": "https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/docs/research_pack/CALIBRATION_AND_THRESHOLDING_PROTOCOL.md",
+          "path": "docs/research_pack/CALIBRATION_AND_THRESHOLDING_PROTOCOL.md"
+        },
+        {
+          "label": "Error Analysis Playbook",
+          "url": "https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/docs/research_pack/ERROR_ANALYSIS_PLAYBOOK.md",
+          "path": "docs/research_pack/ERROR_ANALYSIS_PLAYBOOK.md"
+        },
+        {
+          "label": "Reproducibility Checklist",
+          "url": "https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/docs/research_pack/REPRODUCIBILITY_CHECKLIST.md",
+          "path": "docs/research_pack/REPRODUCIBILITY_CHECKLIST.md"
+        }
+      ],
+      "links": {
+        "code": "https://github.com/ezedeem223/rainfall-prediction-classifier",
+        "implementation": "https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/src/rainfall_prediction/train.py",
+        "evidence": "https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/docs/research_pack/LEAKAGE_AND_SPLIT_RISK_AUDIT.md",
+        "brief": "project_briefs/RAINFALL_BRIEF.md"
+      },
+      "visual": {
+        "path": "rainfall-overview.svg",
+        "alt": "Tabular schematic: weather features, preprocessing, LR/RF/XGBoost, evaluation and a saved inference bundle.",
+        "caption": "Source-based explanatory schematic · not a generated model output",
+        "source_url": "https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/src/rainfall_prediction/train.py",
+        "rights": "Original portfolio schematic/plot; linked scientific evidence retains its terms."
+      }
     }
   ]
 }

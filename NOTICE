@@ -1,0 +1,9 @@
+# Attribution and scope
+
+The portfolio source and original editorial diagrams are covered by the existing root MIT license. This does not relicense the six external scientific repositories, pretrained models, datasets, ECG records, game software or other third-party assets.
+
+public/world-models-overview.svg is copied unchanged from Mohamad Sabbagh's Object-Aware Autoregressive Video World Models v0.1.0, commit 45187e1c00d843d7e3ec508639b56b212bf185c0. Copyright2026 Mohamad Sabbagh; the root MIT permission and warranty text is retained in LICENSE. The figure is a schematic, not generated game imagery. The linked research retains its Simulusion, IRIS, FSQ and parallel-observation references and notices. Reuse of established methods is not a claim of invention.
+
+The five other project graphics and the portfolio social card are original source-based explanatory designs. Waste's chart represents explicitly scoped historical stored values; no model or patient/game output was generated for this portfolio. External evidence remains at the original repositories with its original attribution, rights and scientific limitations.
+
+Browser runtime dependency notices are reproduced in [public/third-party-notices.txt](public/third-party-notices.txt), which is also copied to the production website. React, React DOM, Scheduler and Lucide retain their original copyrights and license text.

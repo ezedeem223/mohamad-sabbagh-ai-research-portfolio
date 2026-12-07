@@ -1,81 +1,73 @@
-# Rainfall Project Brief
-## Rainfall Prediction in Australia using Classical Machine Learning
+# Rainfall Prediction in Australia using Classical Machine Learning
 
-**Repository:** https://github.com/ezedeem223/rainfall-prediction-classifier
-**Portfolio Role:** Tabular/environmental ML breadth; methodology range outside CV; fifth in review order
-**Final Status:** FINALIZED — Rainfall Research Evidence Pack complete
-**Source Confidence:** Repo surface inspected — README, metrics.json, model_comparison.csv, results/ structure verified
+<a id="rainfall-project-brief"></a>
+<a id="project-goal"></a>
+<a id="verified-implementation"></a>
+<a id="finalized-strengthening--rainfall-research-evidence-pack"></a>
+<a id="safe-claims-with-required-caveats"></a>
+<a id="what-must-not-be-claimed"></a>
+<a id="future-extensions-not-current-claims"></a>
+<a id="why-these-evidence-pack-components-matter"></a>
 
----
+[Repository](https://github.com/ezedeem223/rainfall-prediction-classifier) · [Implementation](https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/src/rainfall_prediction/train.py) · [Evidence](https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/docs/research_pack/LEAKAGE_AND_SPLIT_RISK_AUDIT.md)
 
-## Project Goal
+**Source revision:** `12edc03ce8b3c664af731abc087b718014222eae`. **Role:** Statistical modeling, data engineering and evaluation methodology.
 
-Predict next-day rainfall occurrence in Australia using classical ML classifiers (LR, RF, XGBoost) on weather feature data. Primary contribution is a reproducible multi-model comparison with metric provenance, temporal validation protocol, and leakage/split risk audit.
+## Research problem
 
----
+Australian next-day rainfall classification (RainTomorrow) using Logistic Regression, Random Forest and XGBoost, with structured preprocessing, model selection, packaged training/inference interfaces and a documented temporal-split and leakage-risk audit.
 
-## Verified Implementation
+## System and methods
 
-| Component | Details | Source |
-|-----------|---------|--------|
-| Models | Logistic Regression, Random Forest, XGBoost | Inspected README |
-| LR test accuracy | 0.8424 (historical) | Inspected metrics.json |
-| RF test accuracy | 0.8428 (train 0.9999 — severe overfitting) | Inspected metrics.json |
-| XGBoost test accuracy | 0.8519 (XGBoost cells not in current tracked notebook) | Inspected metrics.json |
-| Metrics label | "original README-reported metrics preserved during refactor" | Inspected metrics.json |
-| feature_importance.png | Preserved in results/ from original workflow | Inspected README (results/ structure) |
-| CITATION.cff | Confirmed present | Inspected README |
+The maintained package predicts Australian RainTomorrow from weatherAUS.csv. The archived Melbourne/MelbourneAirport/Watsonia notebook uses a separate same-day RainToday framing; it is not interchangeable evaluation support. Current preprocessing drops missing rows, derives season from Date, applies OneHotEncoder(handle_unknown=ignore) to categorical variables and StandardScaler to numerical variables in a ColumnTransformer/Pipeline. Feature order, target encoding and saved bundle contracts support CSV/JSON probability output.
 
----
+Logistic Regression, Random Forest and XGBoost have config-driven train/evaluate/predict interfaces and package/tests. The source grid contains4 LR +12 RF +16 XGBoost combinations =32, with five folds configured. This is a source/configuration count, not evidence of a newly completed 160-fit run. The joblib bundle records the pipeline, target encoder and feature columns. Model selection uses the configured test-accuracy criterion; selecting on this split is a methodological limitation, not a pristine held-out benchmark.
 
-## Finalized Strengthening — Rainfall Research Evidence Pack
+The evidence pack preserves feature_importance.png, historical metrics, interpretability/calibration protocols, Error Analysis Playbook, temporal-validation protocol, leakage/split risk audit and reproducibility checklist. Future temporal cross-validation and fresh benchmarks remain separate from the archived random-split workflow.
 
-| Component | What Was Built |
-|-----------|---------------|
-| Academic Research Brief | Multi-model comparison framing, methodology breadth, environmental context |
-| Model Card | Models, dataset (weatherAUS.csv), historical metrics with provenance caveats, RF overfitting disclosure, XGBoost caveat |
-| Metric Provenance Matrix | Maps each metric to results/metrics.json source; historical provenance label |
-| Dataset and Task Card | Australian weather dataset; binary: RainTomorrow yes/no |
-| Temporal Validation Protocol | Documents time-leakage risk in random train/test splits on time-series weather data |
-| Leakage and Split Risk Audit | Systematic review of leakage risk in data splitting approach |
-| Interpretability Protocol | Feature importance interpretation using existing results/feature_importance.png |
-| Calibration and Thresholding Protocol | Threshold selection for binary prediction use case |
-| Error Analysis Playbook | How to investigate specific misclassifications |
-| Reproducibility Checklist | Environment, dataset location, configs, script execution |
-| Validation tooling and tests | Confirm evidence pack present; smoke checks |
+## Selected contributions
 
----
+- Australian RainTomorrow task with a separately documented Melbourne-area same-day archived notebook variant.
+- Date-to-season features, missing-value handling, numerical StandardScaler and categorical OneHotEncoder in a ColumnTransformer/Pipeline, with unknown-category behavior explicit.
+- Logistic Regression, Random Forest and XGBoost interfaces; 32 configured grid combinations with five folds, not a newly executed 160-fit claim.
+- Joblib model bundle preserves the fitted pipeline, target encoder and input feature contract; CSV/JSON prediction supports class probabilities.
+- Separate original README metrics and confusion-matrix-derived metrics; RF overfitting, missing archived XGBoost training cells and temporal leakage risks retained.
+- Feature-importance artifact, interpretability and calibration/thresholding protocols, Error Analysis Playbook, temporal-validation protocol and leakage/split risk audit.
 
-## Safe Claims (With Required Caveats)
+## Findings and evidence
 
-- "LR test accuracy: 0.8424 (historical metrics preserved during refactor)"
-- "RF test accuracy: 0.8428, train 0.9999 — severe overfitting documented (historical metrics preserved during refactor)"
-- "XGBoost test accuracy: 0.8519 (historical metrics; XGBoost cells not in current tracked notebook)"
-- "feature_importance.png preserved in results/ from original workflow; interpretation protocol produced"
-- "Temporal validation protocol and leakage/split risk audit completed — documenting time-leakage risk in random splits"
+- **32 × 5 — configured search combinations × folds.** Source configuration · not a newly executed search. [Evidence](https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/configs/train.yaml).
 
-## What Must Not Be Claimed
+Two distinct historical records remain separate. Original README-reported test accuracies are LR0.8424, RF0.8428 and XGBoost0.8519; RF train accuracy 0.9999 highlights overfitting. XGBoost training cells are absent from the tracked notebook, so its row remains reported historical evidence, not source-rederived training. The preserved confusion matrices give LR0.830026455026455 and RF0.8478835978835979 on their1512-entry exports; they are not substituted for the README records. Feature importance is an existing stored artifact, not a fresh interpretation run. Documenting temporal/leakage/calibration protocols does not establish executed temporal generalization or resolved leakage.
 
-- Metrics without their historical-metrics provenance caveat
-- XGBoost metrics without their additional provenance caveat
-- Operational weather forecasting capability
-- Climate science novelty
-- Leakage-free evaluation (temporal leakage risk is documented — not claimed to be resolved)
+- [Leakage And Split Risk Audit](https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/docs/research_pack/LEAKAGE_AND_SPLIT_RISK_AUDIT.md) — `docs/research_pack/LEAKAGE_AND_SPLIT_RISK_AUDIT.md`.
+- [Train](https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/src/rainfall_prediction/train.py) — `src/rainfall_prediction/train.py`.
+- [Metrics](https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/results/metrics.json) — `results/metrics.json`.
+- [Academic Research Brief](https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/docs/research_pack/ACADEMIC_RESEARCH_BRIEF.md) — `docs/research_pack/ACADEMIC_RESEARCH_BRIEF.md`.
+- [Model Card](https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/docs/research_pack/MODEL_CARD.md) — `docs/research_pack/MODEL_CARD.md`.
+- [Metric Provenance Matrix](https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/docs/research_pack/METRIC_PROVENANCE_MATRIX.md) — `docs/research_pack/METRIC_PROVENANCE_MATRIX.md`.
+- [Dataset And Task Card](https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/docs/research_pack/DATASET_AND_TASK_CARD.md) — `docs/research_pack/DATASET_AND_TASK_CARD.md`.
+- [Temporal Validation Protocol](https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/docs/research_pack/TEMPORAL_VALIDATION_PROTOCOL.md) — `docs/research_pack/TEMPORAL_VALIDATION_PROTOCOL.md`.
+- [Leakage And Split Risk Audit](https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/docs/research_pack/LEAKAGE_AND_SPLIT_RISK_AUDIT.md) — `docs/research_pack/LEAKAGE_AND_SPLIT_RISK_AUDIT.md`.
+- [Interpretability Protocol](https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/docs/research_pack/INTERPRETABILITY_PROTOCOL.md) — `docs/research_pack/INTERPRETABILITY_PROTOCOL.md`.
+- [Calibration And Thresholding Protocol](https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/docs/research_pack/CALIBRATION_AND_THRESHOLDING_PROTOCOL.md) — `docs/research_pack/CALIBRATION_AND_THRESHOLDING_PROTOCOL.md`.
+- [Error Analysis Playbook](https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/docs/research_pack/ERROR_ANALYSIS_PLAYBOOK.md) — `docs/research_pack/ERROR_ANALYSIS_PLAYBOOK.md`.
+- [Reproducibility Checklist](https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/docs/research_pack/REPRODUCIBILITY_CHECKLIST.md) — `docs/research_pack/REPRODUCIBILITY_CHECKLIST.md`.
 
-## Future Extensions (Not Current Claims)
+## Reproducibility and access
 
-- Fresh training rerun: replaces historical metrics — requires weatherAUS.csv at data/raw/
-- Temporal cross-validation: addresses documented leakage risk
-- Deep learning baseline for comparison
+Public package, configs and historical outputs; no raw weather dataset or default trained joblib checkpoint is bundled.
 
----
+The original dataset path, config and training/evaluate/predict package routes are documented. No raw data or default joblib checkpoint is distributed. Reproduction requires a local authorized weather dataset and a newly trained or trusted bundle matching feature/target contracts; no such training was done here.
 
-## Why These Evidence Pack Components Matter
+## Limitations
 
-**Temporal Validation Protocol:** Random train/test splits on weather time-series data create time-leakage risk — test points may be temporally adjacent to training points, inflating apparent generalization. Documenting this risk is more credible than ignoring it.
+Historical metrics and documented protocols; temporal validation has not been demonstrated by the preserved runs. Random splitting, selection on test accuracy and historical task/provenance differences constrain interpretation. No leakage-free temporal generalization, climate-science novelty or operational forecasting/API service is claimed.
 
-**Leakage and Split Risk Audit:** Systematically reviews the data splitting approach. Acknowledging a potential methodological limitation is a research maturity signal.
+## Research directions
 
-**Metric Provenance:** The historical metrics in metrics.json are labeled "original README-reported metrics preserved during refactor" — the file itself warns that running training scripts replaces them. Citing these with their provenance is the only honest approach.
+- Fresh training rerun with weatherAUS.csv if dataset available (replaces historical metrics)
+- Deep learning baseline comparison
+- Temporal cross-validation to address leakage risk
 
-**CV framing:** "Reproducible multi-model comparison (LR, RF, XGBoost) for rainfall prediction; historical test accuracies 0.8424/0.8428/0.8519 (original README-reported metrics preserved during refactor); Rainfall Research Evidence Pack with metric provenance matrix, temporal validation protocol, leakage audit, and interpretability protocol."
+These are future questions, not additional completed results. Original source attribution, dataset/model terms and scientific evidence remain at the linked repositories.

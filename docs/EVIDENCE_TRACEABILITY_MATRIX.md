@@ -1,127 +1,183 @@
-# Evidence Traceability Matrix
-## Claim Control — Mohamad Sabbagh AI Research Portfolio
-## Final State — Post-Project Upgrade Sync
+# Evidence traceability matrix
 
-**Purpose:** Map every major portfolio claim to its evidence source, allowed wording, and forbidden wording. Consult before writing CV entries, research statements, professor emails, or any portfolio document. Updated to reflect finalized evidence packs.
+<a id="claim-control--mohamad-sabbagh-ai-research-portfolio"></a>
+<a id="final-state--post-project-upgrade-sync"></a>
+<a id="evidence-confidence-levels"></a>
+<a id="ecg-claims"></a>
+<a id="satellite-claims"></a>
+<a id="waste-claims"></a>
+<a id="aircraft-claims"></a>
+<a id="rainfall-claims"></a>
+<a id="portfolio-level-claims"></a>
+<a id="hallucination-red-lines--never-include-in-any-portfolio-document"></a>
 
----
+Claims are tied to exact source revisions, not inferred from a technology list. Evidence kinds are: implemented source; historically executed training; stored evaluation; derived recorded arithmetic; synthetic fixture; documented protocol; current software check; reported only; not measured; future research. Missing evidence is not zero. Public code/model availability is distinct from an independently reproduced scientific experiment.
 
-## Evidence Confidence Levels
+## Object-Aware Autoregressive Video World Models
 
-| Level | Meaning |
-|-------|---------|
-| **Verified from inspected repo** | Confirmed from direct inspection of README, config files, CITATION.cff, or results/ |
-| **Verified — stored outputs** | Confirmed from repository-preserved artifacts labeled as historical/stored — not a fresh rerun |
-| **Verified — evidence pack** | Confirmed as produced by the research evidence pack in the finalized repository |
-| **Planning hypothesis** | Reasonable inference not confirmed by inspection |
-| **Not verified — do not state** | Cannot be confirmed; must not appear in any portfolio document |
+Revision `45187e1c00d843d7e3ec508639b56b212bf185c0`, inspected 2026-12-07. [Source](https://github.com/ezedeem223/object-aware-video-world-models) · [Full findings](../project_briefs/WORLD_MODELS_BRIEF.md)
 
----
+- **WM-R01** — 60.24%, lower ball reconstruction MAE; R3 → R4 · exposed TRAIN · encoder/FSQ frozen. Kind: derived from recorded values. [Exact evidence](https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/results/README.md). Display: README/site/brief according to scope.
+- **WM-E01** — 16,384, retained dynamics updates; C3 → C4, one lineage · two active T4 ranks. Kind: historically executed training. [Exact evidence](https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/RESEARCH_REPORT_EN.md). Display: README/site/brief according to scope.
+- **WM-E02** — 2.23M, model parameters; 2,230,475 total · experimental R4 + C3/C4. Kind: implemented source / recorded architecture. [Exact evidence](https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/ARCHITECTURE.md). Display: README/site/brief according to scope.
+- **WM-E03** — 44.42, frames / summed request-second; C4 · 1,760 frames / 39.622185622 s · 55 H32 requests · cold included. Kind: derived from recorded measurements. [Exact evidence](https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/results/README.md). Display: README/site/brief according to scope.
+- **WORLD_MODELS-C01** — Exact finite source-dependency graphs: necessary-condition KD-tree filtering, full predicates, earliest witnesses, literal missingness and an independent integer-interval verifier. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/IMPLEMENTATION.md); detailed source/artifact routes in the [brief](../project_briefs/WORLD_MODELS_BRIEF.md).
+- **WORLD_MODELS-C02** — TRAIN-only mature-feature fitting, continuous/discrete controls, FSQ and staged object-aware representation recovery; encoder/FSQ-frozen decoder refinement. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/IMPLEMENTATION.md); detailed source/artifact routes in the [brief](../project_briefs/WORLD_MODELS_BRIEF.md).
+- **WORLD_MODELS-C03** — Block-causal four-layer dynamics with spatial/type/time encodings, action conditioning, reward/end heads and 64 visual IDs predicted in parallel within each autoregressive frame. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/IMPLEMENTATION.md); detailed source/artifact routes in the [brief](../project_briefs/WORLD_MODELS_BRIEF.md).
+- **WORLD_MODELS-C04** — Differentiable generated-history learning with functional recurrent KV graphs, hard-forward surrogate gradients and gradients through frozen-decoder inputs. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/IMPLEMENTATION.md); detailed source/artifact routes in the [brief](../project_briefs/WORLD_MODELS_BRIEF.md).
+- **WORLD_MODELS-C05** — Globally normalized two-rank FP32 optimization and exact model/Adam/sampler/per-rank RNG checkpoint continuation. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/IMPLEMENTATION.md); detailed source/artifact routes in the [brief](../project_briefs/WORLD_MODELS_BRIEF.md).
+- **WORLD_MODELS-C06** — Complete-block caching, generated-ID-only re-prime, scoped cold/warm inference and family→parent→arm counterfactual evaluation. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/IMPLEMENTATION.md); detailed source/artifact routes in the [brief](../project_briefs/WORLD_MODELS_BRIEF.md).
+- **WORLD_MODELS-C07** — Six technical pillars, all 21 mapped contribution units and 43 original claim IDs remain inspectable in the released implementation map. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/IMPLEMENTATION.md); detailed source/artifact routes in the [brief](../project_briefs/WORLD_MODELS_BRIEF.md).
 
-## ECG Claims
+**Claim boundary:** Exposed TRAIN reconstruction qualification; mixed future-dynamics findings. C4 was not adopted; held-out generalization is not established.
 
-| Claim | Evidence Source | Confidence | Allowed Wording | Wording to Avoid |
-|-------|----------------|------------|-----------------|-----------------|
-| Multi-stage pipeline architecture | Inspected README | Verified from inspected repo | "YOLO → EfficientNet-B3 U-Net → ResNet50 fallback → calibration → Viterbi trace → CSV export" | "clinical ECG pipeline" |
-| EffB3 primary segmentation model | Inspected configs/models.yaml | Verified from inspected repo | "EfficientNet-B3 U-Net primary segmentation (phase-9 DDP checkpoint, SCSE decoder)" | Omitting source citation |
-| ResNet50 phase-10 fallback | Inspected configs/models.yaml | Verified from inspected repo | "ResNet50 U-Net fallback (phase-10, SCSE decoder)" | "ResNet50 clinical fallback" |
-| Config-driven model selection | Inspected README | Verified from inspected repo | "Explicit config-driven model selection; notebook-style auto-discovery forbidden" | "adaptive clinical model selection" |
-| Dual-anchor design | Inspected README | Verified from inspected repo | "Dual-anchor design: structural anchor (v57) and performance anchor (v50)" | "clinical dual-anchor" |
-| Viterbi trace extraction | Inspected README | Verified from inspected repo | "Viterbi-based waveform trace extraction" | "Viterbi with clinical accuracy" |
-| Competition-style CSV output | Inspected README | Verified from inspected repo | "Deterministic id,value CSV export" | "clinical diagnostic output" |
-| MIT license / CITATION.cff | Inspected CITATION.cff | Verified from inspected repo | "MIT license; CITATION.cff present (version 0.1.0)" | — |
-| Synthetic ECG benchmark | Evidence pack (tools/synthetic_benchmark/) | Verified — evidence pack | "Parametric synthetic ECG-like benchmark with generation-only and scoring modes" | "clinical benchmark"; "clinically validated evaluation" |
-| Synthetic cases are not real ECG | Evidence pack design | Verified — evidence pack | "Synthetic ECG-like cases from parametric waveforms" | "real patient ECG data"; "clinical ECG dataset" |
-| QC checks on waveform output | Evidence pack (tools/quality/) | Verified — evidence pack | "QC checks: NaN/Inf, flatline, length, amplitude, lead count, inter-lead variance" | "clinical QC validation" |
-| Failure Mode Atlas | Evidence pack (docs/research_pack/) | Verified — evidence pack | "Seed Failure Mode Atlas with conceptual failure categories" | "validated failure analysis" |
-| Academic Research Brief | Evidence pack (docs/research_pack/) | Verified — evidence pack | "Academic research brief with pipeline framing, limitations, and research extensions" | "clinical research brief" |
-| No clinical validation | Verified framing | Verified from inspected repo | "No clinical validation — research implementation only" | Never omit this caveat |
+**Access/terms:** Public source, scalar evidence, reports and original figures; weights, raw data, ROM/state and game-derived media are not distributed. Existing source license and original third-party/data/model notices apply; linking an artifact does not relicense it.
 
----
+## Medical ECG Image-to-Signal Reconstruction Pipeline
 
-## Satellite Claims
+Revision `63763a50141d935704c677608eb9190f2372fdca`, inspected 2026-12-07. [Source](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline) · [Full findings](../project_briefs/ECG_BRIEF.md)
 
-| Claim | Evidence Source | Confidence | Allowed Wording | Wording to Avoid |
-|-------|----------------|------------|-----------------|-----------------|
-| Binary classification task | Inspected README | Verified from inspected repo | "Binary: class_0_non_agri vs class_1_agri" | "production geospatial system" |
-| Keras and PyTorch both implemented | Inspected README | Verified from inspected repo | "Dual-framework: Keras and PyTorch" | "framework-agnostic" (too vague) |
-| CNN + CNN-ViT hybrid comparison | Inspected README | Verified from inspected repo | "CNN baseline and CNN-ViT hybrid comparative study" | "novel CNN-ViT architecture" |
-| Results/ directory preserved | Inspected README | Verified from inspected repo | "Confusion matrices, ROC curves, comparison tables preserved in results/" | "independently reproduced benchmark" |
-| CITATION.cff MIT v1.0.0 | Inspected CITATION.cff | Verified from inspected repo | "MIT license; CITATION.cff v1.0.0, 2026-04-21" | — |
-| Model Comparison Brief | Evidence pack | Verified — evidence pack | "Model Comparison Brief from preserved evaluation artifacts" | "independently benchmarked" |
-| Metric Provenance Matrix | Evidence pack | Verified — evidence pack | "Metric Provenance Matrix documenting preserved historical metrics" | "independently verified metrics" |
-| Experiment Limitation Matrix | Evidence pack | Verified — evidence pack | "Experiment Limitation Matrix: binary scope, no multi-temporal, no cross-dataset" | — |
-| Attention visualization | Not confirmed | Not verified — do not state | "Attention visualization is future-only; requires checkpoint support" | "attention maps demonstrate model reasoning" (unless genuinely generated) |
+- **ECG-M01** — 12-lead, calibrated waveform reconstruction; Image-to-signal pipeline + synthetic evaluation workbench. Kind: implemented source. [Exact evidence](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/README.md). Display: README/site/brief according to scope.
+- **ECG-C01** — YOLO crop detection; EfficientNet-B3 U-Net with scSE as primary and an explicitly selected ResNet50 U-Net fallback, rather than a mandatory sequential segmentation cascade. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/src/ecg_digitizer/runtime/pipeline.py); detailed source/artifact routes in the [brief](../project_briefs/ECG_BRIEF.md).
+- **ECG-C02** — Sobel-projection grid calibration, probability-mask morphology and smoothness-penalized Viterbi extraction; Savitzky–Golay filtering, Butterworth/filtfilt baseline removal, Fourier resampling and Einthoven lead-consistency correction. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/src/ecg_digitizer/runtime/pipeline.py); detailed source/artifact routes in the [brief](../project_briefs/ECG_BRIEF.md).
+- **ECG-C03** — Strict 12-lead waveform validation and deterministic id,value CSV export through a typed/config-driven Python runtime, CLI and API. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/src/ecg_digitizer/runtime/pipeline.py); detailed source/artifact routes in the [brief](../project_briefs/ECG_BRIEF.md).
+- **ECG-C04** — Dual anchors: structural v57/notebook56 and performance v50/notebook49; archived notebooks preserve the lineage without silently redefining the default runtime. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/src/ecg_digitizer/runtime/pipeline.py); detailed source/artifact routes in the [brief](../project_briefs/ECG_BRIEF.md).
+- **ECG-C05** — Parametric synthetic ECG-like cases, MAE/RMSE/SNR-proxy scoring, QC for NaN/Inf, zeros/flatline, amplitude, length, lead count and inter-lead variance. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/src/ecg_digitizer/runtime/pipeline.py); detailed source/artifact routes in the [brief](../project_briefs/ECG_BRIEF.md).
+- **ECG-C06** — Failure Mode Atlas with eight conceptual categories; asset-readiness inspector, synthetic fixture adapter and optional smoke test with SKIPPED_ASSETS_MISSING semantics. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/src/ecg_digitizer/runtime/pipeline.py); detailed source/artifact routes in the [brief](../project_briefs/ECG_BRIEF.md).
 
----
+**Claim boundary:** Synthetic evaluation; no clinical validation or diagnostic accuracy claim.
 
-## Waste Claims
+**Access/terms:** Public runtime and synthetic workbench; three Git LFS pointers declare checkpoints. Actual LFS downloads and loaded inference were not tested here; no patient data is distributed. Existing source license and original third-party/data/model notices apply; linking an artifact does not relicense it.
 
-| Claim | Evidence Source | Confidence | Allowed Wording | Wording to Avoid |
-|-------|----------------|------------|-----------------|-----------------|
-| Fine-tuned VGG16 test accuracy 0.83 | Inspected README (stored notebook outputs) | Verified — stored outputs | "Fine-tuned VGG16 test accuracy: 0.83 (stored notebook outputs on 100 test images)" | Stating without provenance caveat |
-| Best validation accuracy 0.8854 | Inspected README (stored notebook outputs) | Verified — stored outputs | "Best validation accuracy: 0.8854 (stored notebook outputs)" | Stating without provenance caveat |
-| Bundled checkpoint | Inspected README | Verified from inspected repo | "Bundled checkpoint: models/vgg16_waste_classifier.keras" | "production-ready checkpoint" |
-| predict.py inference | Inspected predict.py | Verified from inspected repo | "Direct inference via predict.py (150×150 RGB, Organic/Recyclable)" | "real-time waste sorting" |
-| Test set: 100 images (50/50) | Inspected README | Verified from inspected repo | "100 held-out test images: 50 Organic, 50 Recyclable" | "large-scale evaluation" |
-| Model Release Evidence Pack | Evidence pack | Verified — evidence pack | "Waste Model Release Evidence Pack: model card, release card, metric provenance, limitation documentation" | "production release" |
-| Sustainability framing | Evidence pack | Verified — evidence pack | "Sustainability use-case boundary: waste sorting support — not operational deployment" | "production recycling facility deployment" |
+## Satellite Agricultural Land Classification with CNNs and CNN–ViT Models
 
----
+Revision `7c563a8a39429b02f298004df47f6d270a13d6cf`, inspected 2026-12-07. [Source](https://github.com/ezedeem223/satellite-land-classification-cnn-vit) · [Full findings](../project_briefs/SATELLITE_BRIEF.md)
 
-## Aircraft Claims
+- **SAT-M01** — 4 routes, CNN and CNN–ViT across two frameworks; TensorFlow/Keras and PyTorch · binary agricultural land classification. Kind: implemented source / stored comparison. [Exact evidence](https://github.com/ezedeem223/satellite-land-classification-cnn-vit/blob/7c563a8a39429b02f298004df47f6d270a13d6cf/results/model_comparison.csv). Display: README/site/brief according to scope.
+- **SATELLITE-C01** — Four maintained routes: Keras CNN, PyTorch CNN, Keras CNN–ViT and PyTorch CNN–ViT hybrid; binary class_0_non_agri versus class_1_agri. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/satellite-land-classification-cnn-vit/blob/7c563a8a39429b02f298004df47f6d270a13d6cf/src/satellite_land_classification/pytorch_vit.py); detailed source/artifact routes in the [brief](../project_briefs/SATELLITE_BRIEF.md).
+- **SATELLITE-C02** — Convolutional feature maps bridged to tokens, QKV multi-head self-attention and Transformer blocks; learned positional embeddings in the Keras hybrid. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/satellite-land-classification-cnn-vit/blob/7c563a8a39429b02f298004df47f6d270a13d6cf/src/satellite_land_classification/pytorch_vit.py); detailed source/artifact routes in the [brief](../project_briefs/SATELLITE_BRIEF.md).
+- **SATELLITE-C03** — Memory-versus-generator loading, tf.data mapping/cache/prefetch, Dataset/DataLoader, augmentation and explicit model/config/checkpoint interfaces. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/satellite-land-classification-cnn-vit/blob/7c563a8a39429b02f298004df47f6d270a13d6cf/src/satellite_land_classification/pytorch_vit.py); detailed source/artifact routes in the [brief](../project_briefs/SATELLITE_BRIEF.md).
+- **SATELLITE-C04** — Preserved confusion matrices, ROC curves, classification reports and per-framework comparison rows with metric/checkpoint provenance. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/satellite-land-classification-cnn-vit/blob/7c563a8a39429b02f298004df47f6d270a13d6cf/src/satellite_land_classification/pytorch_vit.py); detailed source/artifact routes in the [brief](../project_briefs/SATELLITE_BRIEF.md).
+- **SATELLITE-C05** — Architecture explainer, dataset/task card, explainability protocol, experiment limitation matrix, reproducibility checklist and source-level tests. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/satellite-land-classification-cnn-vit/blob/7c563a8a39429b02f298004df47f6d270a13d6cf/src/satellite_land_classification/pytorch_vit.py); detailed source/artifact routes in the [brief](../project_briefs/SATELLITE_BRIEF.md).
 
-| Claim | Evidence Source | Confidence | Allowed Wording | Wording to Avoid |
-|-------|----------------|------------|-----------------|-----------------|
-| VGG16 + BLIP pipeline | Inspected README | Verified from inspected repo | "VGG16 binary damage classification + BLIP captioning inspection-support pipeline" | "certified inspection system" |
-| Installable Python package | Inspected README | Verified from inspected repo | "Installable Python package (aircraft_damage) with config-driven scripts" | "production inspection software" |
-| BLIP downloads on first use | Inspected README | Verified from inspected repo | "BLIP assets download on first use — requires internet on first run" | — |
-| Human-review boundary | Evidence pack | Verified — evidence pack | "Explicit human-review boundary: assists reviewers, does not replace inspection judgment" | "automated inspection system" |
-| VL limitations documented | Evidence pack | Verified — evidence pack | "Vision-Language limitations: BLIP not fine-tuned; generic captions on unfamiliar damage types" | "BLIP fine-tuned on aircraft imagery" |
-| No aviation certification | Verified framing | Verified — evidence pack | "No aviation regulatory compliance (FAA, EASA) — inspection-support only" | Never omit this caveat |
+**Claim boundary:** Binary task and historical evaluation artifacts; no isolated causal attention gain or cross-dataset generalization.
 
----
+**Access/terms:** Public source and historical scalar/visual artifacts; image data and default training checkpoints are not bundled. Some archived evaluations refer to external pretrained checkpoints. Existing source license and original third-party/data/model notices apply; linking an artifact does not relicense it.
 
-## Rainfall Claims
+## Aircraft Damage Classification & Automated Report Generation with VGG16 and BLIP
 
-| Claim | Evidence Source | Confidence | Allowed Wording | Wording to Avoid |
-|-------|----------------|------------|-----------------|-----------------|
-| LR test accuracy 0.8424 | Inspected metrics.json | Verified — stored outputs | "LR test accuracy: 0.8424 (historical metrics preserved during refactor)" | Stating without provenance caveat |
-| RF test accuracy 0.8428; train 0.9999 | Inspected metrics.json | Verified — stored outputs | "RF test accuracy: 0.8428, train 0.9999 — severe overfitting documented" | Stating RF accuracy without overfitting note |
-| XGBoost test accuracy 0.8519 | Inspected metrics.json | Verified — stored outputs | "XGBoost test accuracy: 0.8519 (historical metrics; XGBoost cells not in current tracked notebook)" | Stating without XGBoost provenance caveat |
-| feature_importance.png exists | Inspected README (results/ structure) | Verified from inspected repo | "feature_importance.png preserved in results/ from original workflow" | "newly generated feature importance" |
-| Temporal Validation Protocol | Evidence pack | Verified — evidence pack | "Temporal validation protocol documenting time-leakage risk in random train/test splits" | "temporally validated model" |
-| Leakage and Split Risk Audit | Evidence pack | Verified — evidence pack | "Leakage and split risk audit completed" | "leakage-free evaluation" |
-| No operational forecasting | Verified framing | Verified — evidence pack | "No operational weather forecasting — tabular ML benchmark study" | Never omit this caveat |
+Revision `6b327e767c0d3022f90fd5b8cf8cb7658c4aacd5`, inspected 2026-12-07. [Source](https://github.com/ezedeem223/aircraft_damage_vgg16_blip) · [Full findings](../project_briefs/AIRCRAFT_BRIEF.md)
 
----
+- **AIR-M01** — VGG16 + BLIP, classifier-to-report interface; Cross-framework integration · pretrained captioner · human review. Kind: implemented source. [Exact evidence](https://github.com/ezedeem223/aircraft_damage_vgg16_blip/blob/6b327e767c0d3022f90fd5b8cf8cb7658c4aacd5/src/aircraft_damage/report_generator.py). Display: README/site/brief according to scope.
+- **AIRCRAFT-C01** — VGG16 transfer-learning classifier for crack/dent labels coupled to pretrained BLIP caption and summary generation with structured human-review reports. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/aircraft_damage_vgg16_blip/blob/6b327e767c0d3022f90fd5b8cf8cb7658c4aacd5/src/aircraft_damage/report_generator.py); detailed source/artifact routes in the [brief](../project_briefs/AIRCRAFT_BRIEF.md).
+- **AIRCRAFT-C02** — The archived BlipCaptionSummaryLayer bridges Keras to PyTorch through tf.py_function and tf.string; this historical bridge is distinguished from the maintained Python report-generator API. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/aircraft_damage_vgg16_blip/blob/6b327e767c0d3022f90fd5b8cf8cb7658c4aacd5/src/aircraft_damage/report_generator.py); detailed source/artifact routes in the [brief](../project_briefs/AIRCRAFT_BRIEF.md).
+- **AIRCRAFT-C03** — Maintained lazy BLIP loading, automatic CPU/CUDA selection, explicit asset/error status and template fallbacks; config-driven CLI/API and Gradio with bounded config/classifier/report-generator instance caches. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/aircraft_damage_vgg16_blip/blob/6b327e767c0d3022f90fd5b8cf8cb7658c4aacd5/src/aircraft_damage/report_generator.py); detailed source/artifact routes in the [brief](../project_briefs/AIRCRAFT_BRIEF.md).
+- **AIRCRAFT-C04** — Training/evaluation artifacts remain separate from pretrained-model integration; notebook cell 48 records one 32-image evaluation step from a 50-image directory. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/aircraft_damage_vgg16_blip/blob/6b327e767c0d3022f90fd5b8cf8cb7658c4aacd5/src/aircraft_damage/report_generator.py); detailed source/artifact routes in the [brief](../project_briefs/AIRCRAFT_BRIEF.md).
+- **AIRCRAFT-C05** — Inspection Report Protocol, model/task cards, vision-language limitations, failure matrix and reproducibility checklist; first-use BLIP assets require an external download. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/aircraft_damage_vgg16_blip/blob/6b327e767c0d3022f90fd5b8cf8cb7658c4aacd5/src/aircraft_damage/report_generator.py); detailed source/artifact routes in the [brief](../project_briefs/AIRCRAFT_BRIEF.md).
 
-## Portfolio-Level Claims
+**Claim boundary:** Inspection support with human review. BLIP is pretrained, not domain-fine-tuned; the classifier checkpoint is not bundled.
 
-| Claim | Evidence Source | Confidence | Allowed Wording | Wording to Avoid |
-|-------|----------------|------------|-----------------|-----------------|
-| Five Python-first repositories | All inspected | Verified from inspected repo | "Five Python-first repositories with CITATION.cff, MIT licenses, and CI workflows" | "published research" |
-| Reproducibility culture | All evidence packs | Verified — evidence pack | "Each project includes a reproducibility checklist and validation tooling" | "peer-reviewed reproducibility" |
-| No publications | Verified absence | Verified from inspected repo | "Applied research implementations — no peer-reviewed publications claimed" | Any publication claim |
-| No clinical validation | Verified framing | Verified from inspected repo | "No clinical validation in any project" | Any clinical validation hint |
-| No production deployment | Verified framing | Verified from inspected repo | "Research and educational implementations" | "production-deployed systems" |
+**Access/terms:** Public installable source, configs and archived outputs; classifier checkpoint absent. BLIP pretrained assets download on first use and were not downloaded here. Existing source license and original third-party/data/model notices apply; linking an artifact does not relicense it.
 
----
+## Waste Classification with VGG16 Transfer Learning
 
-## Hallucination Red Lines — Never Include in Any Portfolio Document
+Revision `322a36ef33558a32a9bfc3203efe402c15383d33`, inspected 2026-12-07. [Source](https://github.com/ezedeem223/waste-classification-transfer-learning) · [Full findings](../project_briefs/WASTE_BRIEF.md)
 
-1. Clinical validation, diagnostic validity, or IRB approval of any kind
-2. Specific accuracy figures without their exact provenance caveat
-3. Named faculty interest without current web verification
-4. Production deployment claims for any project
-5. Aviation regulatory compliance (FAA, EASA)
-6. Measured environmental impact quantification
-7. Peer-reviewed publication citations (none exist)
-8. Comparison against named baselines without verified access
-9. Synthetic benchmark results labeled as clinical evaluation
-10. BLIP fine-tuned on aircraft imagery (not done)
-11. Attention maps not produced from actual model outputs
-12. Fabricated BLIP report examples or predict.py CLI outputs
-13. XGBoost metrics without provenance caveat
-14. Waste metrics without stored-notebook-outputs caveat
-15. Rainfall metrics without historical-metrics-preserved caveat
+- **WASTE-R01** — 79% → 83%, recorded test accuracy; Historical stored outputs · same 100 test images (50 per class). Kind: stored evaluation. [Exact evidence](https://github.com/ezedeem223/waste-classification-transfer-learning/blob/322a36ef33558a32a9bfc3203efe402c15383d33/docs/research_pack/METRIC_PROVENANCE_MATRIX.md). Display: README/site/brief according to scope.
+- **WASTE-C01** — ImageNet VGG16 feature extraction and selective fine-tuning from block5_conv3 with a custom dense/dropout binary head. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/waste-classification-transfer-learning/blob/322a36ef33558a32a9bfc3203efe402c15383d33/predict.py); detailed source/artifact routes in the [brief](../project_briefs/WASTE_BRIEF.md).
+- **WASTE-C02** — 150×150 RGB input and 1/255 rescaling; augmentation, RMSprop, custom callback/exponential learning-rate schedule, validation-loss checkpointing and configured early stopping. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/waste-classification-transfer-learning/blob/322a36ef33558a32a9bfc3203efe402c15383d33/predict.py); detailed source/artifact routes in the [brief](../project_briefs/WASTE_BRIEF.md).
+- **WASTE-C03** — Recorded frozen-backbone versus fine-tuned comparison on a common 100-image test subset; per-class precision, recall and F1 remain in the evidence pack. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/waste-classification-transfer-learning/blob/322a36ef33558a32a9bfc3203efe402c15383d33/predict.py); detailed source/artifact routes in the [brief](../project_briefs/WASTE_BRIEF.md).
+- **WASTE-C04** — Bundled 104,061,021-byte .keras checkpoint and direct predict.py interface returning Organic/Recyclable probabilities without retraining. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/waste-classification-transfer-learning/blob/322a36ef33558a32a9bfc3203efe402c15383d33/predict.py); detailed source/artifact routes in the [brief](../project_briefs/WASTE_BRIEF.md).
+- **WASTE-C05** — Model release/checkpoint cards, inference reproducibility guide, calibration/thresholding and interpretability protocols, failure matrix, task card and sustainability boundary; historical tests are not new inference validation. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/waste-classification-transfer-learning/blob/322a36ef33558a32a9bfc3203efe402c15383d33/predict.py); detailed source/artifact routes in the [brief](../project_briefs/WASTE_BRIEF.md).
+
+**Claim boundary:** Historical stored outputs · same 100 test images (50 per class). No industrial deployment or measured environmental-impact claim.
+
+**Access/terms:** Public checkpoint is a full tracked Git blob, not an LFS pointer; anonymous headers report 104,061,021 bytes. Prediction code is public; model not downloaded or loaded for this portfolio. Existing source license and original third-party/data/model notices apply; linking an artifact does not relicense it.
+
+## Rainfall Prediction in Australia using Classical Machine Learning
+
+Revision `12edc03ce8b3c664af731abc087b718014222eae`, inspected 2026-12-07. [Source](https://github.com/ezedeem223/rainfall-prediction-classifier) · [Full findings](../project_briefs/RAINFALL_BRIEF.md)
+
+- **RAIN-M01** — 32 × 5, configured search combinations × folds; Source configuration · not a newly executed search. Kind: implemented / configured search. [Exact evidence](https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/configs/train.yaml). Display: README/site/brief according to scope.
+- **RAINFALL-C01** — Australian RainTomorrow task with a separately documented Melbourne-area same-day archived notebook variant. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/src/rainfall_prediction/train.py); detailed source/artifact routes in the [brief](../project_briefs/RAINFALL_BRIEF.md).
+- **RAINFALL-C02** — Date-to-season features, missing-value handling, numerical StandardScaler and categorical OneHotEncoder in a ColumnTransformer/Pipeline, with unknown-category behavior explicit. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/src/rainfall_prediction/train.py); detailed source/artifact routes in the [brief](../project_briefs/RAINFALL_BRIEF.md).
+- **RAINFALL-C03** — Logistic Regression, Random Forest and XGBoost interfaces; 32 configured grid combinations with five folds, not a newly executed 160-fit claim. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/src/rainfall_prediction/train.py); detailed source/artifact routes in the [brief](../project_briefs/RAINFALL_BRIEF.md).
+- **RAINFALL-C04** — Joblib model bundle preserves the fitted pipeline, target encoder and input feature contract; CSV/JSON prediction supports class probabilities. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/src/rainfall_prediction/train.py); detailed source/artifact routes in the [brief](../project_briefs/RAINFALL_BRIEF.md).
+- **RAINFALL-C05** — Separate original README metrics and confusion-matrix-derived metrics; RF overfitting, missing archived XGBoost training cells and temporal leakage risks retained. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/src/rainfall_prediction/train.py); detailed source/artifact routes in the [brief](../project_briefs/RAINFALL_BRIEF.md).
+- **RAINFALL-C06** — Feature-importance artifact, interpretability and calibration/thresholding protocols, Error Analysis Playbook, temporal-validation protocol and leakage/split risk audit. Kind: implemented source / documented evidence. [Implementation](https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/src/rainfall_prediction/train.py); detailed source/artifact routes in the [brief](../project_briefs/RAINFALL_BRIEF.md).
+
+**Claim boundary:** Historical metrics and documented protocols; temporal validation has not been demonstrated by the preserved runs.
+
+**Access/terms:** Public package, configs and historical outputs; no raw weather dataset or default trained joblib checkpoint is bundled. Existing source license and original third-party/data/model notices apply; linking an artifact does not relicense it.
+
+The [complete structured evidence register](EVIDENCE_REGISTER.csv) records stable IDs, contribution/evidence kind, value/unit, comparator, support, split/exposure, source revision/path/row, access/license, limitation, verification status/date and display destinations. Unknown support is explicitly NOT_MEASURED or unresolved, never zero.
+
+## Original evidence rows retained
+
+The following original claim subjects retain their identity and scientific red lines; source routes are now pinned and corrected where the original wording exceeded its support. They are not new experiments. Original rows did not have stable IDs, so LEGACY identifiers record their original project/table order without renumbering any World Models CL claim.
+
+- **LEGACY-ECG-01: Multi-stage pipeline architecture** — [Source, scope and evidence](../project_briefs/ECG_BRIEF.md). Synthetic evaluation; no clinical validation or diagnostic accuracy claim. ResNet50 is the explicitly selected alternative/fallback, not a mandatory sequential stage.
+- **LEGACY-ECG-02: EffB3 primary segmentation model** — [Source, scope and evidence](../project_briefs/ECG_BRIEF.md). Synthetic evaluation; no clinical validation or diagnostic accuracy claim.
+- **LEGACY-ECG-03: ResNet50 phase-10 fallback** — [Source, scope and evidence](../project_briefs/ECG_BRIEF.md). Synthetic evaluation; no clinical validation or diagnostic accuracy claim.
+- **LEGACY-ECG-04: Config-driven model selection** — [Source, scope and evidence](../project_briefs/ECG_BRIEF.md). Synthetic evaluation; no clinical validation or diagnostic accuracy claim.
+- **LEGACY-ECG-05: Dual-anchor design** — [Source, scope and evidence](../project_briefs/ECG_BRIEF.md). Synthetic evaluation; no clinical validation or diagnostic accuracy claim.
+- **LEGACY-ECG-06: Viterbi trace extraction** — [Source, scope and evidence](../project_briefs/ECG_BRIEF.md). Synthetic evaluation; no clinical validation or diagnostic accuracy claim.
+- **LEGACY-ECG-07: Competition-style CSV output** — [Source, scope and evidence](../project_briefs/ECG_BRIEF.md). Synthetic evaluation; no clinical validation or diagnostic accuracy claim.
+- **LEGACY-ECG-08: MIT license / CITATION.cff** — [Source, scope and evidence](../project_briefs/ECG_BRIEF.md). Synthetic evaluation; no clinical validation or diagnostic accuracy claim.
+- **LEGACY-ECG-09: Synthetic ECG benchmark** — [Source, scope and evidence](../project_briefs/ECG_BRIEF.md). Synthetic evaluation; no clinical validation or diagnostic accuracy claim.
+- **LEGACY-ECG-10: Synthetic cases are not real ECG** — [Source, scope and evidence](../project_briefs/ECG_BRIEF.md). Synthetic evaluation; no clinical validation or diagnostic accuracy claim.
+- **LEGACY-ECG-11: QC checks on waveform output** — [Source, scope and evidence](../project_briefs/ECG_BRIEF.md). Synthetic evaluation; no clinical validation or diagnostic accuracy claim.
+- **LEGACY-ECG-12: Failure Mode Atlas** — [Source, scope and evidence](../project_briefs/ECG_BRIEF.md). Synthetic evaluation; no clinical validation or diagnostic accuracy claim.
+- **LEGACY-ECG-13: Academic Research Brief** — [Source, scope and evidence](../project_briefs/ECG_BRIEF.md). Synthetic evaluation; no clinical validation or diagnostic accuracy claim.
+- **LEGACY-ECG-14: No clinical validation** — [Source, scope and evidence](../project_briefs/ECG_BRIEF.md). Synthetic evaluation; no clinical validation or diagnostic accuracy claim.
+- **LEGACY-SATELLITE-01: Binary classification task** — [Source, scope and evidence](../project_briefs/SATELLITE_BRIEF.md). Binary task and historical evaluation artifacts; no isolated causal attention gain or cross-dataset generalization.
+- **LEGACY-SATELLITE-02: Keras and PyTorch both implemented** — [Source, scope and evidence](../project_briefs/SATELLITE_BRIEF.md). Binary task and historical evaluation artifacts; no isolated causal attention gain or cross-dataset generalization.
+- **LEGACY-SATELLITE-03: CNN + CNN-ViT hybrid comparison** — [Source, scope and evidence](../project_briefs/SATELLITE_BRIEF.md). Binary task and historical evaluation artifacts; no isolated causal attention gain or cross-dataset generalization.
+- **LEGACY-SATELLITE-04: Results/ directory preserved** — [Source, scope and evidence](../project_briefs/SATELLITE_BRIEF.md). Binary task and historical evaluation artifacts; no isolated causal attention gain or cross-dataset generalization.
+- **LEGACY-SATELLITE-05: CITATION.cff MIT v1.0.0** — [Source, scope and evidence](../project_briefs/SATELLITE_BRIEF.md). Binary task and historical evaluation artifacts; no isolated causal attention gain or cross-dataset generalization.
+- **LEGACY-SATELLITE-06: Model Comparison Brief** — [Source, scope and evidence](../project_briefs/SATELLITE_BRIEF.md). Binary task and historical evaluation artifacts; no isolated causal attention gain or cross-dataset generalization.
+- **LEGACY-SATELLITE-07: Metric Provenance Matrix** — [Source, scope and evidence](../project_briefs/SATELLITE_BRIEF.md). Binary task and historical evaluation artifacts; no isolated causal attention gain or cross-dataset generalization.
+- **LEGACY-SATELLITE-08: Experiment Limitation Matrix** — [Source, scope and evidence](../project_briefs/SATELLITE_BRIEF.md). Binary task and historical evaluation artifacts; no isolated causal attention gain or cross-dataset generalization.
+- **LEGACY-SATELLITE-09: Attention visualization** — [Source, scope and evidence](../project_briefs/SATELLITE_BRIEF.md). Binary task and historical evaluation artifacts; no isolated causal attention gain or cross-dataset generalization.
+- **LEGACY-WASTE-01: Fine-tuned VGG16 test accuracy 0.83** — [Source, scope and evidence](../project_briefs/WASTE_BRIEF.md). Historical stored outputs · same 100 test images (50 per class). No industrial deployment or measured environmental-impact claim.
+- **LEGACY-WASTE-02: Best validation accuracy 0.8854** — [Source, scope and evidence](../project_briefs/WASTE_BRIEF.md). Historical stored outputs · same 100 test images (50 per class). No industrial deployment or measured environmental-impact claim.
+- **LEGACY-WASTE-03: Bundled checkpoint** — [Source, scope and evidence](../project_briefs/WASTE_BRIEF.md). Historical stored outputs · same 100 test images (50 per class). No industrial deployment or measured environmental-impact claim.
+- **LEGACY-WASTE-04: predict.py inference** — [Source, scope and evidence](../project_briefs/WASTE_BRIEF.md). Historical stored outputs · same 100 test images (50 per class). No industrial deployment or measured environmental-impact claim.
+- **LEGACY-WASTE-05: Test set: 100 images (50/50)** — [Source, scope and evidence](../project_briefs/WASTE_BRIEF.md). Historical stored outputs · same 100 test images (50 per class). No industrial deployment or measured environmental-impact claim.
+- **LEGACY-WASTE-06: Model Release Evidence Pack** — [Source, scope and evidence](../project_briefs/WASTE_BRIEF.md). Historical stored outputs · same 100 test images (50 per class). No industrial deployment or measured environmental-impact claim.
+- **LEGACY-WASTE-07: Sustainability framing** — [Source, scope and evidence](../project_briefs/WASTE_BRIEF.md). Historical stored outputs · same 100 test images (50 per class). No industrial deployment or measured environmental-impact claim.
+- **LEGACY-AIRCRAFT-01: VGG16 + BLIP pipeline** — [Source, scope and evidence](../project_briefs/AIRCRAFT_BRIEF.md). Inspection support with human review. BLIP is pretrained, not domain-fine-tuned; the classifier checkpoint is not bundled.
+- **LEGACY-AIRCRAFT-02: Installable Python package** — [Source, scope and evidence](../project_briefs/AIRCRAFT_BRIEF.md). Inspection support with human review. BLIP is pretrained, not domain-fine-tuned; the classifier checkpoint is not bundled.
+- **LEGACY-AIRCRAFT-03: BLIP downloads on first use** — [Source, scope and evidence](../project_briefs/AIRCRAFT_BRIEF.md). Inspection support with human review. BLIP is pretrained, not domain-fine-tuned; the classifier checkpoint is not bundled.
+- **LEGACY-AIRCRAFT-04: Human-review boundary** — [Source, scope and evidence](../project_briefs/AIRCRAFT_BRIEF.md). Inspection support with human review. BLIP is pretrained, not domain-fine-tuned; the classifier checkpoint is not bundled.
+- **LEGACY-AIRCRAFT-05: VL limitations documented** — [Source, scope and evidence](../project_briefs/AIRCRAFT_BRIEF.md). Inspection support with human review. BLIP is pretrained, not domain-fine-tuned; the classifier checkpoint is not bundled.
+- **LEGACY-AIRCRAFT-06: No aviation certification** — [Source, scope and evidence](../project_briefs/AIRCRAFT_BRIEF.md). Inspection support with human review. BLIP is pretrained, not domain-fine-tuned; the classifier checkpoint is not bundled.
+- **LEGACY-RAINFALL-01: LR test accuracy 0.8424** — [Source, scope and evidence](../project_briefs/RAINFALL_BRIEF.md). Historical metrics and documented protocols; temporal validation has not been demonstrated by the preserved runs.
+- **LEGACY-RAINFALL-02: RF test accuracy 0.8428; train 0.9999** — [Source, scope and evidence](../project_briefs/RAINFALL_BRIEF.md). Historical metrics and documented protocols; temporal validation has not been demonstrated by the preserved runs.
+- **LEGACY-RAINFALL-03: XGBoost test accuracy 0.8519** — [Source, scope and evidence](../project_briefs/RAINFALL_BRIEF.md). Historical metrics and documented protocols; temporal validation has not been demonstrated by the preserved runs.
+- **LEGACY-RAINFALL-04: feature_importance.png exists** — [Source, scope and evidence](../project_briefs/RAINFALL_BRIEF.md). Historical metrics and documented protocols; temporal validation has not been demonstrated by the preserved runs.
+- **LEGACY-RAINFALL-05: Temporal Validation Protocol** — [Source, scope and evidence](../project_briefs/RAINFALL_BRIEF.md). Historical metrics and documented protocols; temporal validation has not been demonstrated by the preserved runs. Temporal validation is a documented protocol, not an executed current result.
+- **LEGACY-RAINFALL-06: Leakage and Split Risk Audit** — [Source, scope and evidence](../project_briefs/RAINFALL_BRIEF.md). Historical metrics and documented protocols; temporal validation has not been demonstrated by the preserved runs.
+- **LEGACY-RAINFALL-07: No operational forecasting** — [Source, scope and evidence](../project_briefs/RAINFALL_BRIEF.md). Historical metrics and documented protocols; temporal validation has not been demonstrated by the preserved runs.
+- **LEGACY-PORTFOLIO-01: Five Python-first repositories** — [Source, scope and evidence](SOURCE_OF_TRUTH.md). Six current source/evidence repositories; no peer-review, clinical or production-validation claim. Source/access/CI terms remain project-specific.
+- **LEGACY-PORTFOLIO-02: Reproducibility culture** — [Source, scope and evidence](SOURCE_OF_TRUTH.md). Six current source/evidence repositories; no peer-review, clinical or production-validation claim. Source/access/CI terms remain project-specific.
+- **LEGACY-PORTFOLIO-03: No publications** — [Source, scope and evidence](SOURCE_OF_TRUTH.md). Six current source/evidence repositories; no peer-review, clinical or production-validation claim. Source/access/CI terms remain project-specific.
+- **LEGACY-PORTFOLIO-04: No clinical validation** — [Source, scope and evidence](SOURCE_OF_TRUTH.md). Six current source/evidence repositories; no peer-review, clinical or production-validation claim. Source/access/CI terms remain project-specific.
+- **LEGACY-PORTFOLIO-05: No production deployment** — [Source, scope and evidence](SOURCE_OF_TRUTH.md). Six current source/evidence repositories; no peer-review, clinical or production-validation claim. Source/access/CI terms remain project-specific.
+
+## Original World Models claim and contribution identities
+
+The originalCL-01–CL-43 IDs and 21 mapped contribution units remain at the [canonical claim matrix](https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/CLAIMS_EVIDENCE_MATRIX.md) and [implementation/contribution map](https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/IMPLEMENTATION.md). No IDs, experiments or successes are invented by portfolio consolidation.
+
+## Material numerical reconciliations
+
+- ECG: three LFS pointer sizes are metadata, not actual downloaded weights or clinical inference.57 historical notebooks are not57independent trials; unsupported detailed historical training counts remain unpromoted.
+- Satellite: Keras CNN0.9925; PyTorch CNN0.9988; Keras hybrid0.9958; PyTorch hybrid0.9990. Stored historical comparison, external-checkpoint/training-snapshot provenance and split comparability remain scoped. No causal attention advantage.
+- Aircraft: the exact archived notebook cell 17/29/48 establishes batch 32, directory50 and one evaluated step, so68.75% applies to32images. Train88.00%, validation 70.83% and loss 0.7326 are archived values, not current runs. Placeholder reports are not results.
+- Waste: 79%→83% is+4percentage points on the same100test images,50 perclass, from stored outputs. Best validation 0.8854 is separate. Nominal generator200test images is not evaluated support. Full104,061,021-byte Git checkpoint and directpredict.py remain tangible access evidence; no fresh load.
+- Rainfall: README LR/RF/XGB0.8424/0.8428/0.8519 differ from CM-derived0.830026455026455/0.8478835978835979; RF train 0.9999 is an overfitting marker, XGB notebook cells absent.32 combinations×5 folds is configuration. Temporal/leakage/calibration/interpretability documents are protocols unless recorded execution proves otherwise.
+- World Models: R4 reconstruction is qualified exposed TRAIN; C0 remains the presentation reference; C4 is not adopted.16,384C3/C4updates form one lineage,44.42frames/summedrequest-second has its exact 1,760/39.622185622 denominator, and 35hosted tests are engineering evidence only.
+
+## Scientific red lines
+
+No clinical/diagnostic or IRB validation; no invented accuracy/denominators, named-faculty endorsement, clinical synthetic evaluation, aviation certification, measured environmental benefit, peer-review acceptance, unsupported comparative benchmark, fabricated attention/report/CLI output, domain-fine-tuned BLIP, unqualified Waste/Rainfall metrics, leakage-free temporal generalization or production deployment. Original attribution and third-party licenses remain. Future questions never become completed results through presentation.

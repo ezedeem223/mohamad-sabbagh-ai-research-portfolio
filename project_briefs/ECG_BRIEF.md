@@ -1,81 +1,77 @@
-# ECG Project Brief
-## Medical ECG Image-to-Signal Reconstruction Pipeline
+# Medical ECG Image-to-Signal Reconstruction Pipeline
 
-**Repository:** https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline
-**Portfolio Role:** Flagship — highest technical depth, highest research value
-**Final Status:** FINALIZED — ECG Research Workbench Seed complete
-**Source Confidence:** Repo surface inspected — README, CITATION.cff, configs/models.yaml verified
+<a id="ecg-project-brief"></a>
+<a id="project-goal"></a>
+<a id="verified-pipeline-architecture"></a>
+<a id="finalized-strengthening--ecg-research-workbench-seed"></a>
+<a id="safe-claims"></a>
+<a id="what-must-not-be-claimed"></a>
+<a id="future-extensions-not-current-claims"></a>
+<a id="research-application-support"></a>
 
----
+[Repository](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline) · [Implementation](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/src/ecg_digitizer/runtime/pipeline.py) · [Evidence](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/docs/research_pack/SYNTHETIC_BENCHMARK_PROTOCOL.md)
 
-## Project Goal
+**Source revision:** `63763a50141d935704c677608eb9190f2372fdca`. **Role:** Biomedical reconstruction and numerical vision.
 
-Reconstruct calibrated, multi-lead ECG waveform signals from paper scan images. This is a structured image-to-signal prediction problem, not a classification task. The output is a continuous time series in standard ECG units recovered from a spatially complex printed image.
+## Research problem
 
----
+Reconstructing calibrated 12-lead ECG waveforms from scanned or photographed sheets through YOLO lead detection, attention-enhanced EfficientNet-B3 U-Net segmentation, a ResNet50 fallback and Viterbi-based numerical tracing. A synthetic research workbench integrates waveform scoring, quality control, failure analysis and runtime compatibility checks.
 
-## Verified Pipeline Architecture
+## System and methods
 
-| Stage | Method | Source |
-|-------|--------|--------|
-| Lead detection | YOLO (`models/best.pt`) | configs/models.yaml |
-| Primary segmentation | EfficientNet-B3 U-Net with SCSE decoder (`best_model_effb3_phase9_ddp (2).pth`) | configs/models.yaml |
-| Fallback segmentation | ResNet50 U-Net with SCSE decoder (`best_model_phase10.pth`) | configs/models.yaml |
-| Calibration | Grid-reference cue detection → amplitude/time mapping | Inspected README |
-| Trace extraction | Viterbi-based path tracking | Inspected README |
-| Export | Deterministic id,value CSV | Inspected README |
+The runtime indexes input sheets deterministically and detects lead regions with YOLO. EfficientNet-B3 U-Net with scSE decoder attention is the primary segmenter; phase10 ResNet50 U-Net/scSE is an explicit config-selected alternative/fallback, not an obligatory second segmentation stage. Registry/config policy forbids automatic notebook-style checkpoint discovery. Structural anchorv57/notebook56, performance anchorv50/notebook49 and secondary performance referencev46/notebook45 preserve different roles.
 
-Model selection is explicit and config-driven. Notebook-style checkpoint auto-discovery is forbidden in core runtime.
+Grid cues calibrate amplitude/time. Probability masks use thresholding, morphology and optional skeleton boosting. Viterbi dynamic programming uses negative-log probability and smoothness penalties; very wide/narrow masks follow the documented simpler extraction path. Filtering, resampling/timing normalization, lead consistency and strict length/value checks precede deterministic id,value CSV export. Typed configuration, Python API and CLI keep orchestration separate from opt-in overlays/debug comparisons.
 
-Dual-anchor design: structural anchor (version 57/notebook 56) + performance anchor (version 50/notebook 49).
+The ECG Research Workbench Seed generates parametric synthetic12-lead ECG-like cases and paper-style images, with clean, blur, noise, low-contrast, rotation and cropped variants. Generation-only/scoring modes provide MAE, RMSE and an SNR-proxy. QC covers NaN/Inf, zeros/flatlines, amplitude, length, lead count and inter-lead variance. The eight-category conceptual atlas adds grid weakness, overlap and calibration ambiguity. Asset readiness, fixture adaptation and optional pipeline smoke tests report SKIPPED_ASSETS_MISSING explicitly.
 
----
+The maintained grid estimator uses Sobel projections, peak spacing and admissible spacing aggregation. Signal postprocessing implements Savitzky–Golay smoothing, Butterworth high-pass filtering with filtfilt, scipy Fourier resampling and Einthoven residual correction. These are inspectable numerical mechanisms, not an isolated clinical-benefit measurement. The archived performance-anchor notebook also bounds a case-level OrderedDict LRU to twelve entries; this is historical case caching, distinct from current model-token caches.
 
-## Finalized Strengthening — ECG Research Workbench Seed
+[Grid estimator](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/src/ecg_digitizer/calibration/grid.py) · [Signal postprocessing](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/src/ecg_digitizer/postprocessing/signal.py) · [Archived performance anchor](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/archive/notebooks/ecg-sim2real-datagenerator-mohamad-sabbagh%20(49).ipynb).
 
-| Component | What Was Built |
-|-----------|---------------|
-| Synthetic benchmark | Parametric ECG-like waveforms → rendered ECG-paper-style images; generation-only mode; scoring mode (MAE, RMSE); optional full-pipeline mode with SKIPPED_ASSETS_MISSING graceful failure |
-| QC checks | NaN/Inf, flatline, length consistency, amplitude range, lead count, inter-lead variance |
-| Failure Mode Atlas (seed) | 5–8 conceptual failure categories: low contrast, rotation, blur, cropped margins, grid weakness, overlapping leads, flatline extraction, calibration ambiguity |
-| Academic Research Brief | Problem framing, pipeline architecture, evaluation design, limitations, proposed research extensions |
-| Pipeline Compatibility Max Pass | Asset readiness inspector; synthetic-to-runtime compatibility tooling |
-| Validation tooling | Tests covering synthetic generation, scoring, QC detection, and research pack existence |
+## Selected contributions
 
----
+- YOLO crop detection; EfficientNet-B3 U-Net with scSE as primary and an explicitly selected ResNet50 U-Net fallback, rather than a mandatory sequential segmentation cascade.
+- Sobel-projection grid calibration, probability-mask morphology and smoothness-penalized Viterbi extraction; Savitzky–Golay filtering, Butterworth/filtfilt baseline removal, Fourier resampling and Einthoven lead-consistency correction.
+- Strict 12-lead waveform validation and deterministic id,value CSV export through a typed/config-driven Python runtime, CLI and API.
+- Dual anchors: structural v57/notebook56 and performance v50/notebook49; archived notebooks preserve the lineage without silently redefining the default runtime.
+- Parametric synthetic ECG-like cases, MAE/RMSE/SNR-proxy scoring, QC for NaN/Inf, zeros/flatline, amplitude, length, lead count and inter-lead variance.
+- Failure Mode Atlas with eight conceptual categories; asset-readiness inspector, synthetic fixture adapter and optional smoke test with SKIPPED_ASSETS_MISSING semantics.
 
-## Safe Claims
+## Findings and evidence
 
-- "Multi-stage ECG image-to-signal reconstruction pipeline with verified model policy (EffB3 primary, ResNet50 fallback)"
-- "Parametric synthetic ECG-like benchmark with generation-only and scoring modes"
-- "QC checks on waveform output arrays (NaN/Inf, flatline, length, amplitude, lead count)"
-- "Seed Failure Mode Atlas with 5–8 conceptual failure categories"
-- "Academic research brief with honest limitations and proposed research extensions"
+- **12-lead — calibrated waveform reconstruction.** Image-to-signal pipeline + synthetic evaluation workbench. [Evidence](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/README.md).
 
-## What Must Not Be Claimed
+The tangible result is a maintained image-to-signal runtime plus synthetic evaluation/QC and compatibility workbench. Model policy, numerical extraction and export behavior are directly inspectable. The public archive contains57 historical notebooks; that is provenance breadth, not57 independent experiments. Specific historical training candidates (YOLOv8x15epochs, pseudo-label1500images/20 epochs, requested40000synthetic samples) are not promoted here without separately reconciled actual run records.
 
-- Clinical validation or diagnostic accuracy of any kind
-- Real ECG reconstruction accuracy (no paired real data benchmark)
-- Production medical device or deployment
-- Synthetic benchmark results as clinical evaluation
-- PhysioNet or external ECG dataset comparisons (not in scope)
+Three inspected Git LFS pointers declare136,715,059,53,454,686 and 135,647,702-byte model objects. Their existence is not evidence of downloaded weights or successful current patient-image inference. No paired clinical reconstruction accuracy, diagnostic result or external PhysioNet comparison is established. Synthetic scoring and fixture checks remain explicitly synthetic.
 
----
+- [Synthetic Benchmark Protocol](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/docs/research_pack/SYNTHETIC_BENCHMARK_PROTOCOL.md) — `docs/research_pack/SYNTHETIC_BENCHMARK_PROTOCOL.md`.
+- [Pipeline](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/src/ecg_digitizer/runtime/pipeline.py) — `src/ecg_digitizer/runtime/pipeline.py`.
+- [Pipeline Compat](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/tree/63763a50141d935704c677608eb9190f2372fdca/tools/pipeline_compat) — `tools/pipeline_compat`.
+- [Academic Research Brief](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/docs/research_pack/ACADEMIC_RESEARCH_BRIEF.md) — `docs/research_pack/ACADEMIC_RESEARCH_BRIEF.md`.
+- [Synthetic Benchmark Protocol](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/docs/research_pack/SYNTHETIC_BENCHMARK_PROTOCOL.md) — `docs/research_pack/SYNTHETIC_BENCHMARK_PROTOCOL.md`.
+- [Evaluation Protocol](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/docs/research_pack/EVALUATION_PROTOCOL.md) — `docs/research_pack/EVALUATION_PROTOCOL.md`.
+- [Failure Mode Atlas](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/docs/research_pack/FAILURE_MODE_ATLAS.md) — `docs/research_pack/FAILURE_MODE_ATLAS.md`.
+- [Reproducibility Checklist](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/docs/research_pack/REPRODUCIBILITY_CHECKLIST.md) — `docs/research_pack/REPRODUCIBILITY_CHECKLIST.md`.
+- [Ecg Pipeline Compatibility Runbook](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/docs/research_pack/ECG_PIPELINE_COMPATIBILITY_RUNBOOK.md) — `docs/research_pack/ECG_PIPELINE_COMPATIBILITY_RUNBOOK.md`.
+- [Pipeline Compatibility Protocol](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/docs/research_pack/PIPELINE_COMPATIBILITY_PROTOCOL.md) — `docs/research_pack/PIPELINE_COMPATIBILITY_PROTOCOL.md`.
 
-## Future Extensions (Not Current Claims)
+## Reproducibility and access
 
-1. Phase 2 Failure Mode Atlas: real examples from actual pipeline runs on edge-case inputs
-2. Real clinical ECG benchmark: requires paired image/signal data with data-use controls
-3. Comparison against published ECG digitization methods: requires verified access
-4. Synthetic-to-real transfer study: systematic gap characterization
+Public runtime and synthetic workbench; three Git LFS pointers declare checkpoints. Actual LFS downloads and loaded inference were not tested here; no patient data is distributed.
 
----
+Model policy/config, synthetic protocol, evaluation protocol, failure atlas, compatibility runbook and reproducibility checklist are linked below. Generation/scoring can be inspected without patient data. A skipped asset-dependent smoke test is not a pass; clinical data and required checkpoints need independent access and appropriate controls.
 
-## Research Application Support
+## Limitations
 
-1. **Problem framing:** Non-trivial image-to-signal reconstruction with evaluation methodology dimension — not just engineering
-2. **Research workbench:** Synthetic benchmark adds evaluation framework thinking; honest about what synthetic evaluation proves and doesn't prove
-3. **Failure awareness:** Seed Failure Mode Atlas demonstrates research maturity — understanding where the model breaks, not just where it works
-4. **Reproducibility:** Config-driven model selection, archived provenance, reproducibility checklist
+Synthetic evaluation; no clinical validation or diagnostic accuracy claim. Synthetic cases are ECG-like, not patient data. Competition score values were not preserved reliably enough for a numeric headline; late filtering heuristics and fallback quality remain open. The export contract is competition-style; diagnostic validity, medical-device deployment and paired clinical accuracy are not claimed.
 
-**CV framing:** "Multi-stage ECG image-to-signal reconstruction pipeline (YOLO, EfficientNet-B3 U-Net, Viterbi); ECG Research Workbench Seed with parametric synthetic benchmark, QC checks, seed Failure Mode Atlas, and academic research brief; no clinical validation claimed."
+## Research directions
+
+- Real clinical ECG benchmark (requires paired image/signal data with data-use controls)
+- Attention visualization over lead detection regions
+- Extended failure mode atlas with real pipeline runs on edge cases
+- Comparison against published ECG digitization methods (requires verified access)
+
+These are future questions, not additional completed results. Original source attribution, dataset/model terms and scientific evidence remain at the linked repositories.

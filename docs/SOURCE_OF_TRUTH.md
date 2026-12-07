@@ -1,211 +1,90 @@
-# Source of Truth
-## Verified Project State — Mohamad Sabbagh AI Research Portfolio
-## Final State — Post-Project Upgrade Sync
+# Project evidence & availability
 
-**Purpose:** Ground truth for all five project repositories in their finalized state. Every claim below carries a verification label so a reviewer can see exactly what is confirmed, from which artifact, and with what caveat.
+<a id="source-of-truth"></a>
+<a id="verified-project-state--mohamad-sabbagh-ai-research-portfolio"></a>
+<a id="final-state--post-project-upgrade-sync"></a>
+<a id="ground-rules"></a>
+<a id="project-1--ecg-image-to-signal-reconstruction-pipeline"></a>
+<a id="finalized-strengthening-verified"></a>
+<a id="safe-claims"></a>
+<a id="what-must-not-be-claimed-do-not-state"></a>
+<a id="future-only-future-only"></a>
+<a id="project-2--satellite-land-classification-with-cnn-and-cnn-vit"></a>
+<a id="project-3--aircraft-damage-classification-and-report-generation"></a>
+<a id="project-4--waste-classification-using-transfer-learning"></a>
+<a id="safe-claims-with-required-caveat"></a>
+<a id="project-5--rainfall-prediction-in-australia"></a>
+<a id="safe-claims-with-required-caveats"></a>
+<a id="what-this-repository-must-not-do"></a>
 
----
+Verified source revisions for the six projects. Public navigation uses current repositories; claim-level links use the immutable revision below. A visible workflow file is not evidence of a successful current hosted run. Linked scientific licenses, model/data policies and third-party notices retain their own scope.
 
-## Ground Rules
+## Object-Aware Autoregressive Video World Models
 
-1. All five projects are now **finalized** with research evidence packs committed to their repositories.
-2. Claims marked **[VERIFIED]** are confirmed from direct repository surface inspection.
-3. Claims marked **[VERIFIED — stored outputs]** are from repository-preserved artifacts, not fresh reruns.
-4. Claims marked **[HYPOTHESIS]** remain unconfirmed planning assumptions.
-5. Claims marked **[FUTURE ONLY]** must not be presented as completed work.
-6. Claims marked **[DO NOT STATE]** must never appear in portfolio documents.
+- **Source revision:** `45187e1c00d843d7e3ec508639b56b212bf185c0`; tree `1c69a154681f4adeac820d1dc10b521ec860bb3d`; inspected 2026-12-07.
+- **State:** Historical scientific records and current source inspection only; portfolio software checks are separate.
+- **Available:** Public source, scalar evidence, reports and original figures; weights, raw data, ROM/state and game-derived media are not distributed.
+- **Boundary:** Exposed TRAIN reconstruction qualification; mixed future-dynamics findings. C4 was not adopted; held-out generalization is not established.
+- **Terms:** Existing source license and original third-party/data/model notices apply; linking an artifact does not relicense it.
 
----
+[Canonical repository](https://github.com/ezedeem223/object-aware-video-world-models) · [Primary evidence](https://github.com/ezedeem223/object-aware-video-world-models/blob/45187e1c00d843d7e3ec508639b56b212bf185c0/docs/RESEARCH_REPORT_EN.pdf) · [Full brief](../project_briefs/WORLD_MODELS_BRIEF.md)
 
-## Project 1 — ECG Image-to-Signal Reconstruction Pipeline
+## Medical ECG Image-to-Signal Reconstruction Pipeline
 
-**Repository:** https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline
-**Portfolio Role:** Flagship. Most technically complex. Highest academic depth.
-**Final Status:** FINALIZED — ECG Research Workbench Seed complete.
-**Inspection status:** `repo surface inspected` — README, CITATION.cff, configs/models.yaml verified.
+- **Source revision:** `63763a50141d935704c677608eb9190f2372fdca`; tree `494418440bddb5f7ce7aa55a91f96c180e5a0fd6`; inspected 2026-12-07.
+- **State:** Historical scientific records and current source inspection only; portfolio software checks are separate.
+- **Available:** Public runtime and synthetic workbench; three Git LFS pointers declare checkpoints. Actual LFS downloads and loaded inference were not tested here; no patient data is distributed.
+- **Boundary:** Synthetic evaluation; no clinical validation or diagnostic accuracy claim.
+- **Terms:** Existing source license and original third-party/data/model notices apply; linking an artifact does not relicense it.
 
-### Finalized strengthening [VERIFIED]
+[Canonical repository](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline) · [Primary evidence](https://github.com/ezedeem223/medical-ecg-image-to-signal-reconstruction-pipeline/blob/63763a50141d935704c677608eb9190f2372fdca/docs/research_pack/SYNTHETIC_BENCHMARK_PROTOCOL.md) · [Full brief](../project_briefs/ECG_BRIEF.md)
 
-- Runtime pipeline: YOLO → EfficientNet-B3 U-Net primary → ResNet50 U-Net fallback → calibration → Viterbi trace extraction → validated CSV export
-- Model policy from `configs/models.yaml`: detector `best.pt` (YOLO); primary `best_model_effb3_phase9_ddp (2).pth` (EffB3, SCSE); fallback `best_model_phase10.pth` (ResNet50, SCSE)
-- ECG Research Workbench Seed: parametric synthetic benchmark, scoring utility, QC checks
-- Seed Failure Mode Atlas: 5–8 conceptual failure categories
-- Academic Research Brief: 2–3 pages, honest limitations
-- Pipeline Compatibility Max Pass and asset readiness inspector
-- Synthetic-to-runtime compatibility tooling with SKIPPED_ASSETS_MISSING graceful failure
-- MIT license; CITATION.cff version 0.1.0
+## Satellite Agricultural Land Classification with CNNs and CNN–ViT Models
 
-### Safe claims
+- **Source revision:** `7c563a8a39429b02f298004df47f6d270a13d6cf`; tree `7be607809d352b3461b264367db1680f3e998f21`; inspected 2026-12-07.
+- **State:** Historical scientific records and current source inspection only; portfolio software checks are separate.
+- **Available:** Public source and historical scalar/visual artifacts; image data and default training checkpoints are not bundled. Some archived evaluations refer to external pretrained checkpoints.
+- **Boundary:** Binary task and historical evaluation artifacts; no isolated causal attention gain or cross-dataset generalization.
+- **Terms:** Existing source license and original third-party/data/model notices apply; linking an artifact does not relicense it.
 
-- "Multi-stage ECG image-to-signal reconstruction pipeline with YOLO detection, EfficientNet-B3 U-Net segmentation, calibration, and Viterbi trace extraction"
-- "Explicit config-driven model selection; notebook-style auto-discovery forbidden in core runtime"
-- "Synthetic ECG-like benchmark (parametric waveforms) with generation-only and scoring modes"
-- "QC checks on waveform output arrays (NaN/Inf, flatline, length, amplitude range, lead count)"
-- "Seed Failure Mode Atlas documenting conceptual pipeline failure categories"
+[Canonical repository](https://github.com/ezedeem223/satellite-land-classification-cnn-vit) · [Primary evidence](https://github.com/ezedeem223/satellite-land-classification-cnn-vit/blob/7c563a8a39429b02f298004df47f6d270a13d6cf/results/model_comparison.csv) · [Full brief](../project_briefs/SATELLITE_BRIEF.md)
 
-### What must not be claimed [DO NOT STATE]
+## Aircraft Damage Classification & Automated Report Generation with VGG16 and BLIP
 
-- Clinical validation or diagnostic accuracy of any kind
-- Real ECG reconstruction accuracy (no paired real data benchmark)
-- Production medical device or deployment
-- Synthetic benchmark results as clinical evaluation
-- PhysioNet or external ECG dataset comparisons
+- **Source revision:** `6b327e767c0d3022f90fd5b8cf8cb7658c4aacd5`; tree `cdc4d0370ee7d1350ab7043474b16494565b8bda`; inspected 2026-12-07.
+- **State:** Historical scientific records and current source inspection only; portfolio software checks are separate.
+- **Available:** Public installable source, configs and archived outputs; classifier checkpoint absent. BLIP pretrained assets download on first use and were not downloaded here.
+- **Boundary:** Inspection support with human review. BLIP is pretrained, not domain-fine-tuned; the classifier checkpoint is not bundled.
+- **Terms:** Existing source license and original third-party/data/model notices apply; linking an artifact does not relicense it.
 
-### Future only [FUTURE ONLY]
+[Canonical repository](https://github.com/ezedeem223/aircraft_damage_vgg16_blip) · [Primary evidence](https://github.com/ezedeem223/aircraft_damage_vgg16_blip/blob/6b327e767c0d3022f90fd5b8cf8cb7658c4aacd5/docs/research_pack/INSPECTION_REPORT_PROTOCOL.md) · [Full brief](../project_briefs/AIRCRAFT_BRIEF.md)
 
-- Real clinical ECG benchmark with paired image/signal data
-- Extended failure atlas from actual pipeline runs on edge cases
-- Comparison against published ECG digitization methods
+## Waste Classification with VGG16 Transfer Learning
 
----
+- **Source revision:** `322a36ef33558a32a9bfc3203efe402c15383d33`; tree `7544b7c0cd6fb9f7b7c6ff8e9107f77dc5ed9c78`; inspected 2026-12-07.
+- **State:** Historical scientific records and current source inspection only; portfolio software checks are separate.
+- **Available:** Public checkpoint is a full tracked Git blob, not an LFS pointer; anonymous headers report 104,061,021 bytes. Prediction code is public; model not downloaded or loaded for this portfolio.
+- **Boundary:** Historical stored outputs · same 100 test images (50 per class). No industrial deployment or measured environmental-impact claim.
+- **Terms:** Existing source license and original third-party/data/model notices apply; linking an artifact does not relicense it.
 
-## Project 2 — Satellite Land Classification with CNN and CNN-ViT
+[Canonical repository](https://github.com/ezedeem223/waste-classification-transfer-learning) · [Primary evidence](https://github.com/ezedeem223/waste-classification-transfer-learning/blob/322a36ef33558a32a9bfc3203efe402c15383d33/docs/research_pack/CHECKPOINT_AND_INFERENCE_CARD.md) · [Full brief](../project_briefs/WASTE_BRIEF.md)
 
-**Repository:** https://github.com/ezedeem223/satellite-land-classification-cnn-vit
-**Portfolio Role:** Second strongest academic project. Primary remote sensing pillar.
-**Final Status:** FINALIZED — Satellite Research Evidence Pack complete.
-**Inspection status:** `repo surface inspected` — README, CITATION.cff verified; results/ confirmed.
+## Rainfall Prediction in Australia using Classical Machine Learning
 
-### Finalized strengthening [VERIFIED]
+- **Source revision:** `12edc03ce8b3c664af731abc087b718014222eae`; tree `cc4d649c667d331bbd5b38732a5cd6f3f21f74e1`; inspected 2026-12-07.
+- **State:** Historical scientific records and current source inspection only; portfolio software checks are separate.
+- **Available:** Public package, configs and historical outputs; no raw weather dataset or default trained joblib checkpoint is bundled.
+- **Boundary:** Historical metrics and documented protocols; temporal validation has not been demonstrated by the preserved runs.
+- **Terms:** Existing source license and original third-party/data/model notices apply; linking an artifact does not relicense it.
 
-- Binary land-use classification: class_0_non_agri vs class_1_agri
-- CNN baseline and CNN-ViT hybrid comparative study; Keras and PyTorch both implemented
-- Research Evidence Pack: academic brief, model comparison brief, metric provenance matrix, experiment limitation matrix, CNN-ViT explainer, dataset and task card, explainability protocol, reproducibility checklist
-- Preserved evaluation artifacts in results/: confusion matrices, ROC curves, comparison tables
-- MIT license; CITATION.cff version 1.0.0, dated 2026-04-21
-- Neutral academic naming; no state-of-the-art claims
+[Canonical repository](https://github.com/ezedeem223/rainfall-prediction-classifier) · [Primary evidence](https://github.com/ezedeem223/rainfall-prediction-classifier/blob/12edc03ce8b3c664af731abc087b718014222eae/docs/research_pack/LEAKAGE_AND_SPLIT_RISK_AUDIT.md) · [Full brief](../project_briefs/RAINFALL_BRIEF.md)
 
-### Safe claims
+## Execution and availability distinctions
 
-- "Comparative CNN vs CNN-ViT evaluation for binary agricultural land classification from satellite imagery"
-- "Dual-framework implementation (Keras, PyTorch) with preserved evaluation artifacts"
-- "Metric provenance matrix and experiment limitation matrix documenting binary scope, dataset constraints, no multi-temporal analysis"
+World Models v0.1.0 remains pinned to45187e1c00d843d7e3ec508639b56b212bf185c0. Its35 hosted source/evidence-contract tests passed at that exact revision; this is separate from neural training or independent scientific replication. R4 qualification, C0 presentation role and C4 non-adoption remain unchanged.
 
-### What must not be claimed [DO NOT STATE]
+ECG's Git LFS pointer metadata declares136,715,059,53,454,686 and 135,647,702-byte objects; the pointers were inspected, not the weight objects. Synthetic-only fixture and SKIPPED_ASSETS_MISSING states must not be relabeled as loaded full-pipeline inference. Satellite's scoped MIT covers original code/docs while embedded third-party notebook notices remain; automatic NOASSERTION metadata does not mean no license. Aircraft needs an absent classifier checkpoint and external first-use BLIP assets. Waste's full104,061,021-byte tracked checkpoint is publicly available, but no new inference was performed here. Rainfall needs an external dataset and a separately trained bundle; its stored metrics have more than one provenance.
 
-- State-of-the-art performance
-- Production geospatial or real-time satellite analysis capability
-- Attention maps not produced from actual model outputs
-- Cross-dataset generalization
+## Future and unsupported claims
 
-### Future only [FUTURE ONLY]
-
-- Attention visualization (only if checkpoint supports extraction without retraining)
-- Multi-class extension or multi-temporal analysis
-
----
-
-## Project 3 — Aircraft Damage Classification and Report Generation
-
-**Repository:** https://github.com/ezedeem223/aircraft_damage_vgg16_blip
-**Portfolio Role:** Applied CV + vision-language breadth. Third in review order.
-**Final Status:** FINALIZED — Aircraft Research Evidence Pack complete.
-**Inspection status:** `repo surface inspected` — README, scripts, results/sample_predictions/ verified.
-
-### Finalized strengthening [VERIFIED]
-
-- VGG16 binary damage classification + BLIP captioning pipeline
-- Research Evidence Pack: academic brief, model card, metric provenance, inspection report protocol, VL limitations, failure mode matrix, dataset and task card, reproducibility checklist
-- Explicit human-review boundary throughout all documentation
-- Installable Python package (aircraft_damage); config-driven scripts (run_demo.py, run_predict.py)
-- BLIP downloads assets on first use; no domain fine-tuning (documented as limitation)
-- No aviation certification or production inspection claims
-
-### Safe claims
-
-- "VGG16 + BLIP inspection-support workflow: classification label + generated inspection text from visual input"
-- "Explicit human-review boundary: assists review, does not replace inspection judgment"
-- "Vision-language limitations documented: BLIP generic captions on unfamiliar damage types"
-
-### What must not be claimed [DO NOT STATE]
-
-- Aviation regulatory compliance (FAA, EASA)
-- Certified or safety-critical inspection tooling
-- BLIP fine-tuned on aircraft imagery
-- Fabricated BLIP report examples
-
-### Future only [FUTURE ONLY]
-
-- BLIP domain fine-tuning (requires labeled aviation dataset)
-- Formal report quality evaluation
-
----
-
-## Project 4 — Waste Classification using Transfer Learning
-
-**Repository:** https://github.com/ezedeem223/waste-classification-transfer-learning
-**Portfolio Role:** Strongest direct-inference project. Sustainability framing.
-**Final Status:** FINALIZED — Waste Model Release Evidence Pack complete.
-**Inspection status:** `repo surface inspected` — README, predict.py, stored metrics verified.
-
-### Finalized strengthening [VERIFIED]
-
-- Fine-tuned VGG16 binary classifier: Organic (O) vs Recyclable (R)
-- Verified metrics from stored notebook outputs: test accuracy 0.83, best validation accuracy 0.8854 (100 test images: 50 O, 50 R)
-- Bundled checkpoint: models/vgg16_waste_classifier.keras; direct inference via predict.py (150×150 input)
-- Waste Model Release Evidence Pack: model card, release card, checkpoint and inference card, metric provenance matrix, dataset and task card, sustainability use-case boundary, failure mode matrix, calibration and thresholding protocol, interpretability protocol, inference reproducibility guide, reproducibility checklist
-- CI import-path guard; validation tooling and tests
-
-### Safe claims (with required caveat)
-
-- "Fine-tuned VGG16 test accuracy: 0.83 (stored notebook outputs on 100 test images — 50 Organic, 50 Recyclable)"
-- "Best validation accuracy: 0.8854 (stored notebook outputs)"
-- "Bundled checkpoint with predict.py for direct inference; no retraining required"
-- "Sustainability use-case boundary documented: waste sorting support, not operational deployment"
-
-### What must not be claimed [DO NOT STATE]
-
-- Metrics without stored-notebook-outputs provenance caveat
-- Production recycling facility deployment
-- Measured environmental impact
-
-### Future only [FUTURE ONLY]
-
-- Multi-class waste extension
-- Fresh benchmark rerun (replaces historical metrics)
-
----
-
-## Project 5 — Rainfall Prediction in Australia
-
-**Repository:** https://github.com/ezedeem223/rainfall-prediction-classifier
-**Portfolio Role:** Tabular/environmental ML breadth. Methodology range signal.
-**Final Status:** FINALIZED — Rainfall Research Evidence Pack complete.
-**Inspection status:** `repo surface inspected` — README, metrics.json, model_comparison.csv verified.
-
-### Finalized strengthening [VERIFIED]
-
-- LR, RF, and XGBoost comparison for binary rainfall prediction on weatherAUS.csv
-- Historical metrics from results/metrics.json: LR test 0.8424; RF test 0.8428, train 0.9999 (severe overfitting); XGBoost test 0.8519
-- XGBoost provenance caveat: cells not in current tracked notebook
-- feature_importance.png already exists in results/ as preserved artifact
-- Rainfall Research Evidence Pack: model card, metric provenance matrix, dataset and task card, temporal validation protocol, leakage and split risk audit, interpretability protocol, calibration and thresholding protocol, error analysis playbook, reproducibility checklist
-- CITATION.cff confirmed
-
-### Safe claims (with required caveats)
-
-- "LR test accuracy 0.8424; RF test accuracy 0.8428 (train 0.9999 — severe overfitting documented); XGBoost test accuracy 0.8519 — historical metrics preserved during refactor"
-- "feature_importance.png preserved in results/ from original workflow"
-- "Temporal validation protocol and leakage/split risk audit completed"
-- "XGBoost metrics carry provenance caveat: cells not in current tracked notebook"
-
-### What must not be claimed [DO NOT STATE]
-
-- Metrics without historical-metrics provenance caveat
-- Operational weather forecasting capability
-- Climate science novelty
-
-### Future only [FUTURE ONLY]
-
-- Fresh training rerun with weatherAUS.csv (replaces historical metrics — requires dataset confirmation)
-- Temporal cross-validation addressing leakage risk
-
----
-
-## What This Repository Must Not Do
-
-- Modify any of the five project repositories
-- Fabricate metrics, affiliations, or validations
-- Name specific faculty without current web verification
-- Present synthetic ECG benchmark as clinical evaluation
-- Start new repo hardening unless a specific defect is found
+Clinical paired-data reconstruction accuracy, cross-dataset satellite generalization, domain-fine-tuned BLIP, certified aircraft inspection, industrial recycling deployment, measured environmental impact and operational weather forecasting are not demonstrated. Attention maps and report examples require actual provenance and rights; they cannot be invented. Hypotheses, planned temporal studies, compression, expanded failure atlases and 3D/egocentric/continual-learning directions remain future work. Scientific repositories are the source of record; this portfolio neither reruns nor modifies them.

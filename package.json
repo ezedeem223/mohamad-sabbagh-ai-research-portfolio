@@ -1,12 +1,14 @@
 {
   "name": "mohamad-sabbagh-ai-research-portfolio",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0 --port 5000",
     "build": "tsc -b && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "check:content": "node tools/check-content.mjs",
+    "typecheck": "tsc -b"
   },
   "dependencies": {
     "framer-motion": "^11.18.2",
@@ -19,6 +21,9 @@
     "@types/react-dom": "^18.3.7",
     "@vitejs/plugin-react": "^4.7.0",
     "typescript": "^5.9.3",
-    "vite": "^5.4.21"
+    "vite": "^6.4.6"
+  },
+  "engines": {
+    "node": ">=24.23.0 <25"
   }
 }
