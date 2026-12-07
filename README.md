@@ -16,7 +16,7 @@ World Models · Generative Video · Computer Vision · Machine Learning Systems
 
 I develop and evaluate machine learning systems for visual representation learning, action-conditioned video generation and multimodal perception. My work connects model training with algorithm design, numerical and distributed engineering, efficient inference, and experimental evaluation.
 
-[Research statement](docs/RESEARCH_STATEMENT.md) · [Selected research overview](docs/ONE_PAGE_RESEARCH_DOSSIER.md) · [GitHub](https://github.com/ezedeem223) · [LinkedIn](https://www.linkedin.com/in/mohamed-sabbagh-b3a709309) · [Website](https://mohamad-sabbagh-ai-research-portfolio--za9699185.replit.app)
+[Research statement](docs/RESEARCH_STATEMENT.md) · [Selected research overview](docs/ONE_PAGE_RESEARCH_DOSSIER.md) · [GitHub](https://github.com/ezedeem223) · [LinkedIn](https://www.linkedin.com/in/mohamed-sabbagh-b3a709309) · [Website](https://ezedeem223.github.io/)
 
 ## Featured research
 

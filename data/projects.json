@@ -14,7 +14,7 @@
     "introduction": "I develop and evaluate machine learning systems for visual representation learning, action-conditioned video generation and multimodal perception. My work connects model training with algorithm design, numerical and distributed engineering, efficient inference, and experimental evaluation.",
     "github": "https://github.com/ezedeem223",
     "linkedin": "https://www.linkedin.com/in/mohamed-sabbagh-b3a709309",
-    "website": "https://mohamad-sabbagh-ai-research-portfolio--za9699185.replit.app",
+    "website": "https://ezedeem223.github.io/",
     "research_directions": "I am interested in temporally coherent world models, conditioning beyond discrete actions, robust visual representations, efficient inference and evaluation under distribution shift. Egocentric video, continual learning and 3D/camera-conditioned generation are future directions; they are not results demonstrated by these projects."
   },
   "capability_groups": [
